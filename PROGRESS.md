@@ -1,5 +1,7 @@
 # Work log
 
+V2 comparison tooling now checks both checker-policy identities, actual traced prompts, matching model/settings/cases/answer policy, and reconciled provider calls. It reports answerable abstentions and appropriate conflict contracts separately from exact matches, errors and overhead. Added a negative tradeoff regression where fewer abstentions accompany lost conflict detection. Fifty-six tests pass. The original paired development process remains live; no v2 conclusion yet.
+
 V2 study: added a separate revision recorder and paired development command without changing the original frozen runtime. Fourteen development cases reuse known conflicts, benign near-matches, and all three adaptive availability failures. Version metadata and actual checker trace hashes are tested. Fifty-five tests pass. Starting one serial pass each for v1 and v2 with a fifty-six-call worst-case cap. No effectiveness conclusion yet; a new final set is still required after development.
 
 2026-11-03: The owner explicitly delegated final review decisions and requested removal of the review-request page. Removed that page and its current links, resolved the manual-review hold, and retained accurate reviewer attribution. Final decision: the reported substantive judgments stand, including conflict failures, unnecessary abstentions, and the limits of the small authored evaluation. No independent human assessment or universal protection is claimed. Earlier pending-review entries below are historical.
