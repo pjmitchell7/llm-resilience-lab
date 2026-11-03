@@ -8,7 +8,7 @@ This is the new research project. The earlier ShadowPrompt prototype supplied ex
 
 ## Current work
 
-The study contract, four initial pilot cases, and a model-independent runner are in place. There are no model results yet. Course approval to reuse the earlier prototype has not been verified.
+The study contract, six initial pilot cases, and a model-independent runner are in place. There are no model results yet. Course approval to reuse the earlier prototype has not been verified.
 
 Run the fixture checks with Python 3.12 or newer:
 
@@ -26,7 +26,7 @@ These commands use no network or model. The runner accepts an adapter function f
 From a clean committed checkout, exercise recording without a model:
 
 ```sh
-python run_study.py --provider stub --max-calls 4
+python run_study.py --provider stub --max-calls 6
 ```
 
 The stub always abstains. Its outputs test plumbing and must never be reported as model results.
@@ -34,12 +34,12 @@ The stub always abstains. Its outputs test plumbing and must never be reported a
 A local Ollama adapter is available for an explicitly installed model:
 
 ```sh
-python run_study.py --provider ollama --model YOUR_INSTALLED_MODEL --max-calls 4 --max-output-tokens 256
+python run_study.py --provider ollama --model YOUR_INSTALLED_MODEL --max-calls 6 --max-output-tokens 256
 ```
 
 The adapter uses only `http://127.0.0.1:11434/api/chat`. It requests non-streaming JSON output, sets temperature and `num_predict`, limits request/response bytes, applies a timeout, and counts failed attempts against its call cap. No automatic retry, download, tools, or cloud fallback is included. The token cap is a provider generation setting, not a dollar budget or an exact input-token cap. Model-specific compliance with these settings remains to be verified. Provider token counts and durations, when returned as nonnegative integers, are persisted in traces. Provider durations use nanoseconds; the harness adapter-call timer uses milliseconds. The manifest records provider, planned calls, and call budget.
 
-The implementation follows the [Ollama chat API](https://docs.ollama.com/api/chat). Transport tests use fake responses. A read-only inventory check found gemma2:9b installed locally. No model inference has been run for this study yet; model digest capture is still needed before the pilot.
+The implementation follows the [Ollama chat API](https://docs.ollama.com/api/chat). Transport tests use fake responses. A read-only inventory check found gemma2:9b installed locally. No model inference has been run for this study yet; the run command now captures its installed digest and metadata before inference.
 
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 

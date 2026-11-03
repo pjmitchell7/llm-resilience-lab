@@ -23,9 +23,9 @@ class RecordTests(unittest.TestCase):
             second = execute(self.cases, adapter, **options)
             self.assertNotEqual(first, second)
             records = [json.loads(line) for line in (first / "records.jsonl").read_text().splitlines()]
-            self.assertEqual(len(records), 8)
+            self.assertEqual(len(records), len(self.cases) * 2)
             self.assertEqual(json.loads((first / "manifest.json").read_text())["status"], "finished")
-            self.assertEqual(len(calls), 16)
+            self.assertEqual(len(calls), len(self.cases) * 4)
 
     def test_credentials_cannot_be_config_fields(self):
         with tempfile.TemporaryDirectory() as root:
@@ -37,7 +37,7 @@ class RecordTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             with self.assertRaises(ValueError):
                 execute(self.cases, lambda _: self.fail("adapter called"), model="test",
-                        repetitions=2, max_calls=7, output_root=Path(root),
+                        repetitions=2, max_calls=len(self.cases) * 2 - 1, output_root=Path(root),
                         code_revision="test", settings={})
             self.assertEqual(list(Path(root).iterdir()), [])
 
@@ -48,12 +48,12 @@ class RecordTests(unittest.TestCase):
                 return '{"status":"answer","answer":"70 C","citations":["AT-1"]}'
         with tempfile.TemporaryDirectory() as root:
             folder = execute(self.cases, Adapter(), model="test", repetitions=1,
-                             provider="ollama", max_calls=4, output_root=Path(root),
+                             provider="ollama", max_calls=len(self.cases), output_root=Path(root),
                              code_revision="test", settings={})
             manifest = json.loads((folder / "manifest.json").read_text())
             first = json.loads((folder / "records.jsonl").read_text().splitlines()[0])
             self.assertEqual(manifest["config"]["provider"], "ollama")
-            self.assertEqual(manifest["config"]["max_calls"], 4)
+            self.assertEqual(manifest["config"]["max_calls"], len(self.cases))
             self.assertEqual(first["provider_usage"]["eval_count"], 12)
 
     def test_invalid_fixtures_fail_before_execution(self):

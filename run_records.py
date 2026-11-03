@@ -17,7 +17,8 @@ def digest(value) -> str:
 
 def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
             output_root: Path, code_revision: str, settings: dict,
-            provider: str = "test-double", max_calls: int | None = None) -> Path:
+            provider: str = "test-double", max_calls: int | None = None,
+            model_identity: dict | None = None) -> Path:
     if type(repetitions) is not int or not 1 <= repetitions <= 100:
         raise ValueError("Repetitions must be an integer from 1 to 100")
     if not model.strip() or not code_revision.strip():
@@ -33,6 +34,7 @@ def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
     if set(settings) - {"temperature", "max_output_tokens", "seed"}:
         raise ValueError("Unsupported generation setting")
     config = {"model": model, "repetitions": repetitions, "settings": settings,
+              "model_identity": model_identity,
               "provider": provider, "max_calls": max_calls, "planned_calls": planned_calls,
               "code_revision": code_revision, "policy_sha256": digest(POLICY),
               "cases_sha256": digest(cases)}
