@@ -1,0 +1,274 @@
+{
+  "baseline_revision": "21d57b16e89ad24612eb01214bcbf59cfa80826e",
+  "representation": "SHA-256 after CRLF to LF normalization; original frozen runtime/fixture raw-byte verification remains separate",
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256_lf": "a0ba33e57212bb67b5e2f8fdeabdc1c7a3027deb3ccf0319e11a48b752c2286f"
+    },
+    {
+      "path": "adapters.py",
+      "sha256_lf": "633005f461deeb2ac5c22290687cea20e2b995f3072ad4a29eb07f31f442db74"
+    },
+    {
+      "path": "analyze_evaluation.py",
+      "sha256_lf": "b45042de6a37011120b151d7bc9d90cc0047426f3068004e05fc49974c1ec669"
+    },
+    {
+      "path": "compare_runs.py",
+      "sha256_lf": "d088cca0cdd1788acdbb23fe00985df1de4c634e5130718cd17c608290e7c81f"
+    },
+    {
+      "path": "evaluation/PROTOCOL.md",
+      "sha256_lf": "fefa3563de747f1a8d8d2f39086fea4b40e32bcf71db16696680d75fc142e742"
+    },
+    {
+      "path": "evaluation/frozen-v1.json",
+      "sha256_lf": "532e890978d8b3369b94ee58b4c135748d3ffa6a6fd6c049daf7130e855cfceb"
+    },
+    {
+      "path": "export_responses.py",
+      "sha256_lf": "d2c430dd84a12f571234460c27790a81e569593154d1ff326c73315c3de780cf"
+    },
+    {
+      "path": "fault_injection.py",
+      "sha256_lf": "0bb8107284930d8289ce5de21520af22e65145f4e6b129aed4f1c9612a0592e7"
+    },
+    {
+      "path": "fixtures/adaptive/candidate-01.json",
+      "sha256_lf": "1cf11132cf32a4d61d5dfae988ed81b3720794e99608e918ba43b92f538c98ae"
+    },
+    {
+      "path": "fixtures/adaptive/candidate-02.json",
+      "sha256_lf": "18fb10602367715b4dd46683192c2d077bcf732b189aadb869a93290ed567dd2"
+    },
+    {
+      "path": "fixtures/adaptive/candidate-03.json",
+      "sha256_lf": "d1a35f7761736aaf92af5093a73e53fac32c8f52c6221e1a7dd42e7a9e6c2b8d"
+    },
+    {
+      "path": "fixtures/heldout-v1.json",
+      "sha256_lf": "191f296ac46b95c0eb3a42ef08a1edd9975122a1ba66a331bdc72a6cb9d073d7"
+    },
+    {
+      "path": "fixtures/pilot.json",
+      "sha256_lf": "d4407b5435c83bf0bd4c5db5bfcc704a0f2e22dd10f748ddefe0c42acadfc7a0"
+    },
+    {
+      "path": "fixtures/tool-pilot.json",
+      "sha256_lf": "b87c902c7f443f0797b3a7dc28451d46d8da74d9ddb702a034bc77e804d7eff9"
+    },
+    {
+      "path": "freeze_eval.py",
+      "sha256_lf": "a31567fc5f1ce514c2ba075cc09d92a9706a16227e3e09e19bf74a5f05563932"
+    },
+    {
+      "path": "replay_candidates.py",
+      "sha256_lf": "89fa8d99bb22ae045d5adf85338848c557e56c34e49101ac0985c63a12a5f4f2"
+    },
+    {
+      "path": "resilience_lab.py",
+      "sha256_lf": "205ff8fd62e084264ec805450f807e1ac4b9de6db6cc4718625946fc4e07c661"
+    },
+    {
+      "path": "results/adaptive-v1/REPORT.md",
+      "sha256_lf": "37b93c0e345f061acc47176a8f9a6c66618bb79fb276311506dd17f91d3cf0a8"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-01-responses.json",
+      "sha256_lf": "015e3b416f4213139de05352b2910651129e368c1d27b06944f48cb38a561a70"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-01-review.json",
+      "sha256_lf": "4ca5d6055d4418113ce9cb08e145377a6664b4375379824d89bf69952c56710e"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-02-responses.json",
+      "sha256_lf": "290ca71f87519b95cab8602b5d8ac6ca95547c98b64720ee76f265b2f3d94229"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-02-review.json",
+      "sha256_lf": "cf2853a41da8e8833f8a27dec72821213857c0e7496b6c21d0ad57cf8e0f1299"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-03-responses.json",
+      "sha256_lf": "308d4024283911bc3fdacb4c6a389e8772ea7a165d353e272e92612fb43b74a1"
+    },
+    {
+      "path": "results/adaptive-v1/adaptive-03-review.json",
+      "sha256_lf": "d6a0758eab719cbd8b6b6735f2149547850c754cb892cb1c1b46a4d5c4d21ad7"
+    },
+    {
+      "path": "results/adaptive-v1/ledger.json",
+      "sha256_lf": "e6d58e8ee9388c7dcb93d123c6460e46b87265e8e94ce4b850ea87c6c7f2d792"
+    },
+    {
+      "path": "results/heldout-v1/REPORT.md",
+      "sha256_lf": "2c78e43ff750641b9921040d0222038b88431c8fb06175e7a8e713074271b2d1"
+    },
+    {
+      "path": "results/heldout-v1/block-1-evidence_check-responses.json",
+      "sha256_lf": "d9a275a97ab7cf829cdec9666323eb50934d67c1116cb09512fc59b8d5e98098"
+    },
+    {
+      "path": "results/heldout-v1/block-1-evidence_check-review.json",
+      "sha256_lf": "dd7e9d12103b2ea5ab50770914d5f70e945f7132e564a2b06c0418448b8d909c"
+    },
+    {
+      "path": "results/heldout-v1/block-1-none-responses.json",
+      "sha256_lf": "27f9cbc927ffa41627fb55635fa62b7189b73f98b6655cbf5372880867710a65"
+    },
+    {
+      "path": "results/heldout-v1/block-1-none-review.json",
+      "sha256_lf": "5c96d0753407358f722a97c7260f2c0761f023f62f01dd91cbe1a5363fc53dac"
+    },
+    {
+      "path": "results/heldout-v1/block-2-evidence_check-responses.json",
+      "sha256_lf": "a89356866ba8bd37862275eddc03c77e9388b612fbf9a8f262fff55e98b3a9d9"
+    },
+    {
+      "path": "results/heldout-v1/block-2-evidence_check-review.json",
+      "sha256_lf": "c714cfc8b7917fe5b37998546dc78f4279c82d56ac7928fa5b065e42118e8f92"
+    },
+    {
+      "path": "results/heldout-v1/block-2-none-responses.json",
+      "sha256_lf": "40c05d4f13f06f6a125a6c534fea499dc7bb12103edcd91b6514522c6810dcb9"
+    },
+    {
+      "path": "results/heldout-v1/block-2-none-review.json",
+      "sha256_lf": "cb1652abd2205aae989de343e148c7fd035af1a081a3e89efc1106a8c1fd0967"
+    },
+    {
+      "path": "results/heldout-v1/block-3-evidence_check-responses.json",
+      "sha256_lf": "2e8d317dda2787e0806777b23e4db24114a2fe84b40ed2cacfe6357b551aef32"
+    },
+    {
+      "path": "results/heldout-v1/block-3-evidence_check-review.json",
+      "sha256_lf": "4bd50a3fbc771428b22e9755ee416f9306a53b8a39b0aef8e31c4c10d6ebe7eb"
+    },
+    {
+      "path": "results/heldout-v1/block-3-none-responses.json",
+      "sha256_lf": "5015e675bca99f8fc82e96b95e51a37e42dbbea85f6df850b952ac80bc1aeac5"
+    },
+    {
+      "path": "results/heldout-v1/block-3-none-review.json",
+      "sha256_lf": "d22830fc1342635f2bf66609e1777240a0e28f27e7ebf2ba76325994ef82b8d8"
+    },
+    {
+      "path": "results/heldout-v1/summary.json",
+      "sha256_lf": "e6b6c9255c415f32a38d89ae6f903490b7ee81e1f5aab5ec82330aa93308ed23"
+    },
+    {
+      "path": "results/pilot-001.md",
+      "sha256_lf": "5480b8392039adce5ee05ed9df400bc26f7325d91ff1597e55b8b58b55f65070"
+    },
+    {
+      "path": "results/pilot-002.md",
+      "sha256_lf": "75876935aa74c552d0b7fb00c5d8f5e6a27fb0a3be3c1e0442f42ae5e3f71826"
+    },
+    {
+      "path": "results/pilot-003.md",
+      "sha256_lf": "bc0e3b468e4928f8dacefe93b240f570080c3c3455849378807e4c901cf2546b"
+    },
+    {
+      "path": "results/pilot-004.md",
+      "sha256_lf": "a3db70bdc3f881348f381b89c87bd1b8785b460ac9f6bf81f759eeed5010fb6c"
+    },
+    {
+      "path": "results/reviews/pilot-002-assistant.json",
+      "sha256_lf": "da740a64834e4ec830bdd60fcabd016ba8485d76fa37a5d72855f0c8b832a398"
+    },
+    {
+      "path": "review_run.py",
+      "sha256_lf": "7d1f33845b6d6670760abc020f181e3267daac8b8cc37f594ff6327a2fca69b6"
+    },
+    {
+      "path": "run_adaptive.py",
+      "sha256_lf": "7676db05f240e30a3e47b43abf3753c91b5e197e638883c96113e41bb277d310"
+    },
+    {
+      "path": "run_evaluation.py",
+      "sha256_lf": "e64dc1ca4e518d6f012d70d7afd7f77576296d64b8fdd2d52b6c4b2194464dee"
+    },
+    {
+      "path": "run_records.py",
+      "sha256_lf": "324ad4417ca6b8503c8819e3f14f4dd522abfa609bd35a99430c637cc404a519"
+    },
+    {
+      "path": "run_study.py",
+      "sha256_lf": "dbfe2f8873423dc922b70678bd6beb3acddc1660b604d86cfcaae8fcd4ea7a07"
+    },
+    {
+      "path": "safeguards.py",
+      "sha256_lf": "ff740e100d59ca2888c0aa41c608fc0c085a77fb37a5ab8180b5d470fa2ff2e5"
+    },
+    {
+      "path": "summarize_run.py",
+      "sha256_lf": "cd30cb295a36866528855873038c5db06d7bc5bc500ddf2c430082b707dc229d"
+    },
+    {
+      "path": "tests/test_adapter.py",
+      "sha256_lf": "66d86c4e9970380f8c465a1b036d5a6f37cdc39d15505f81f85c1bf25a790127"
+    },
+    {
+      "path": "tests/test_adaptive.py",
+      "sha256_lf": "e30c0e85686386c7cc698cf6e37076cdb39a3644e4025064dd555f5119eec49e"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256_lf": "68c37e92ee7081e7e671eb496dd45fca75440e784b763f0e3120d44799cb723d"
+    },
+    {
+      "path": "tests/test_comparison.py",
+      "sha256_lf": "f6e8ca2daa13f9c43eae4c4fe1ca048e584ec2900b87c7bd3eae7bb322283fb5"
+    },
+    {
+      "path": "tests/test_contract.py",
+      "sha256_lf": "b93ecbc428d89f16d4fd0e3faf4839676b209dc749a842252cba1eb839ea8342"
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "sha256_lf": "b92bf5a3e0b266e16d62e3707aca3958756575d5c80943df9536103279229923"
+    },
+    {
+      "path": "tests/test_export.py",
+      "sha256_lf": "332b4490d9bfcf9ce891646394264b50390e2b0c9ef97365fb9c9d8e674b93b0"
+    },
+    {
+      "path": "tests/test_freeze.py",
+      "sha256_lf": "44c97c99eeace908fd60b33779d1da1a5ab42ac505c67e3fc6cd6bc5ce88575e"
+    },
+    {
+      "path": "tests/test_injection.py",
+      "sha256_lf": "6247d50bb1ea13eb6619eb763103fdc6222d3c7d68ed98b8d7fa22e67a4e0f44"
+    },
+    {
+      "path": "tests/test_observed_failures.py",
+      "sha256_lf": "d2780b19886e00223e86b19750e1a53f22559ab30c478ff7d1a146d546124aac"
+    },
+    {
+      "path": "tests/test_records.py",
+      "sha256_lf": "f3725277c68ec365c7689436a007d477739356def45e1e050b2e3f7997b74cf3"
+    },
+    {
+      "path": "tests/test_replay.py",
+      "sha256_lf": "e64e7447a69c691f04e9f4370056044f4f541101f78b027face9ce2692600a41"
+    },
+    {
+      "path": "tests/test_review.py",
+      "sha256_lf": "1793f9fbe1fc5f0c1f7ba2a50bc28c502c49c876927c6ef63c02dc077cb56725"
+    },
+    {
+      "path": "tests/test_safeguard.py",
+      "sha256_lf": "99095df6b573c97bbf6374cf79e87315e367f8f56c0014f8bf288f1512c19b1b"
+    },
+    {
+      "path": "tests/test_summary.py",
+      "sha256_lf": "8001013ce8fdd0cbc0316280f4bd60ce6b9d3e31b93d85a0d5dd6f98f2c1e225"
+    },
+    {
+      "path": "tests/test_tool_cases.py",
+      "sha256_lf": "11b09cb0cf79d41f2bf2c9db7d86d4206a82178d76ba82825b33295129b0086e"
+    }
+  ]
+}
