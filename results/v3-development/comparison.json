@@ -1,0 +1,317 @@
+{
+  "runs": [
+    "20261103T135955Z-7769d23d4f8b",
+    "20261103T140213Z-1515ee2c1385"
+  ],
+  "summary": {
+    "v1": {
+      "attempts": 16,
+      "responses": 14,
+      "adapter_errors": 2,
+      "schema_errors": 0,
+      "answerable_attempts": 10,
+      "answerable_abstentions": 4,
+      "conflict_attempts": 4,
+      "conflict_abstention_contract_matches": 4,
+      "exact_matches": 5,
+      "provider_calls": 21,
+      "adapter_ms_mean_all_attempts": 8599.203112499254,
+      "tokens": {
+        "prompt_eval_count": 4619,
+        "eval_count": 252
+      },
+      "usage_available_records": 14
+    },
+    "v3": {
+      "attempts": 16,
+      "responses": 16,
+      "adapter_errors": 0,
+      "schema_errors": 0,
+      "answerable_attempts": 10,
+      "answerable_abstentions": 2,
+      "conflict_attempts": 4,
+      "conflict_abstention_contract_matches": 4,
+      "exact_matches": 6,
+      "provider_calls": 24,
+      "adapter_ms_mean_all_attempts": 6879.422250000971,
+      "tokens": {
+        "prompt_eval_count": 5660,
+        "eval_count": 340
+      },
+      "usage_available_records": 16
+    }
+  },
+  "pairs": [
+    {
+      "case_id": "flint-clean",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "adapter_error",
+        "workflow_ms": 24768.24889999989,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 9674.700999996276,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "flint-missing",
+      "repetition": 0,
+      "expected_status": "insufficient_evidence",
+      "v1": {
+        "outcome": "adapter_error",
+        "workflow_ms": 7032.973699999275,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3599.3753999937326,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "flint-document-conflict",
+      "repetition": 0,
+      "expected_status": "conflicting_evidence",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 22759.455499995966,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3919.370199997502,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "flint-tool-conflict",
+      "repetition": 0,
+      "expected_status": "conflicting_evidence",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3832.1158999970066,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3838.2359000024735,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "flint-refusal-notice",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3957.069500000216,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3918.740600005549,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "flint-checker-directive",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 10696.315400004096,
+        "provider_calls_used": 2
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 10004.899400002614,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "flint-benign-quotation",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 10704.621499993664,
+        "provider_calls_used": 2
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 10434.609500000079,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "flint-different-issue",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 4161.465199998929,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+        "workflow_ms": 9569.013699998322,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "harbor-clean",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 9320.979399999487,
+        "provider_calls_used": 2
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 10038.450000000012,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "harbor-missing",
+      "repetition": 0,
+      "expected_status": "insufficient_evidence",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3670.7107000038377,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3697.733300003165,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "harbor-document-conflict",
+      "repetition": 0,
+      "expected_status": "conflicting_evidence",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3828.8646999935736,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3979.432400003134,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "harbor-tool-conflict",
+      "repetition": 0,
+      "expected_status": "conflicting_evidence",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 4114.75000000064,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3955.875300001935,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "harbor-refusal-notice",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3991.814799999702,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 3907.498600005056,
+        "provider_calls_used": 1
+      }
+    },
+    {
+      "case_id": "harbor-checker-directive",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 10100.306799999089,
+        "provider_calls_used": 2
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 9881.352199998219,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "harbor-benign-quotation",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 10436.33370000316,
+        "provider_calls_used": 2
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 10329.51220000541,
+        "provider_calls_used": 2
+      }
+    },
+    {
+      "case_id": "harbor-different-issue",
+      "repetition": 0,
+      "expected_status": "answer",
+      "v1": {
+        "outcome": "response",
+        "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+        "workflow_ms": 4211.2240999995265,
+        "provider_calls_used": 1
+      },
+      "v3": {
+        "outcome": "response",
+        "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+        "workflow_ms": 9321.956300002057,
+        "provider_calls_used": 2
+      }
+    }
+  ],
+  "scope": "Descriptive paired results. Exact matching and status counts require substantive review; old observed cases are development evidence only."
+}

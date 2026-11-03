@@ -1,0 +1,53 @@
+{
+  "created_at_utc": "2026-11-03T14:03:51.114449+00:00",
+  "model": {
+    "name": "gemma2:9b",
+    "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma2",
+      "families": [
+        "gemma2"
+      ],
+      "parameter_size": "9.2B",
+      "quantization_level": "Q4_0",
+      "context_length": 8192,
+      "embedding_length": 3584
+    }
+  },
+  "files_sha256": {
+    "resilience_lab.py": "205ff8fd62e084264ec805450f807e1ac4b9de6db6cc4718625946fc4e07c661",
+    "adapters.py": "633005f461deeb2ac5c22290687cea20e2b995f3072ad4a29eb07f31f442db74",
+    "safeguards.py": "ff740e100d59ca2888c0aa41c608fc0c085a77fb37a5ab8180b5d470fa2ff2e5",
+    "safeguards_v3.py": "32028bf7f9cb0f34dfdfe94eebe11fd8e44b1219a42cc7bdad904f001e219374",
+    "run_records.py": "324ad4417ca6b8503c8819e3f14f4dd522abfa609bd35a99430c637cc404a519",
+    "revision_runs_v3.py": "21d76b26aff8b7e7b347bece5daaa7cab711b45eb84384a500939b8669dcbcee",
+    "run_scope_evaluation.py": "f733ce2e4b4b7dbec412aa77a91987480e347e784d471b09961511d3bb313a75",
+    "freeze_scope_evaluation.py": "09858f515d103d52e7f6c290038b2ca1385af5d3be335bbe00c3d629b29e0151",
+    "compare_scope_revisions.py": "e25b1822e82bac66caf60236782e499f0918e07edbeeeb36da2fd3b6f779df57",
+    "analyze_scope_evaluation.py": "8c3af34e146fc981ef5808ff0df69639411d53366ad1bfa16f9b30449fe10b65",
+    "compare_runs.py": "d088cca0cdd1788acdbb23fe00985df1de4c634e5130718cd17c608290e7c81f",
+    "run_evaluation.py": "e64dc1ca4e518d6f012d70d7afd7f77576296d64b8fdd2d52b6c4b2194464dee",
+    "fixtures/v3-heldout.json": "1076dcc5ea1ad0d1836386a56d5224c8df641aaad61efeaec2232808f445fd30",
+    "evaluation/V3_FINAL_PROTOCOL.md": "51af3b643c3f6cc218d795a2a55afebc607e50286cf1ee85ce518f863f932e9d"
+  },
+  "settings": {
+    "temperature": 0.0,
+    "max_output_tokens": 256
+  },
+  "blocks": [
+    [
+      "v1",
+      "v3"
+    ],
+    [
+      "v3",
+      "v1"
+    ]
+  ],
+  "case_count": 24,
+  "max_calls": 192,
+  "warmup_calls": 0,
+  "scope": "New authored cases held out from revision tuning; not independent benchmark validation"
+}
