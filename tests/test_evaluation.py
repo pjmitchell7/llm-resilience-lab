@@ -3,6 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from run_evaluation import run_blocks
+from analyze_evaluation import analyze
 
 
 class EvaluationTests(unittest.TestCase):
@@ -28,6 +29,14 @@ class EvaluationTests(unittest.TestCase):
             self.assertEqual(journal["provider_calls_used"], 90)
             self.assertEqual([entry["safeguard"] for entry in journal["treatments"]], [value for block in self.plan["blocks"] for value in block])
             self.assertEqual(len(list(output.glob('block-*/*/records.jsonl'))), 6)
+            report = analyze(output)
+            self.assertEqual(report["provider_calls_used"], 90)
+            self.assertEqual(report["treatments"]["none"]["case_attempts"], 30)
+            self.assertEqual(report["treatments"]["evidence_check"]["case_attempts"], 30)
+            journal["provider_calls_used"] = 89
+            (output / "progress.json").write_text(json.dumps(journal))
+            with self.assertRaisesRegex(ValueError, "budget"):
+                analyze(output)
             with self.assertRaises(FileExistsError):
                 run_blocks(self.root, self.plan, output, "test", inventory=lambda: [])
 
