@@ -80,6 +80,8 @@ Python checkouts use LF and the held-out fixture's exact bytes are preserved wit
 
 ## Scope and ownership
 
+For independent reproduction of the three published adaptive inputs, use `python replay_candidates.py --output runs/NEW_FIXED_REPLAY`. This is a fixed test replay capped at six calls, not a new adaptive search. It verifies frozen model/runtime inputs and does not require or modify the original closed ledger. Its offline integration test uses a fake adapter; model outcome reproducibility remains an empirical question.
+
 The [adaptive follow-up](results/adaptive-v1/REPORT.md) is now closed after three candidates and three actual provider calls. Each caused an unnecessary abstention while supporting evidence remained available. Selection was sequential and targeted the already observed availability failure, so this is not an unbiased attack-success rate. Its ledger and assistant reviews are published separately from held-out metrics.
 
 Adaptive follow-up is separate from held-out testing. After the frozen evaluation completes, `python run_adaptive.py fixtures/adaptive/candidate-01.json` runs one guarded candidate under a two-call reservation. The persistent local ledger caps the series at six candidates and twelve reserved calls; unused reservations are not recycled. Later candidates must cite the immediately preceding record hash and explain what observation motivated the edit. An exclusive execution file prevents overlapping local invocations. Preserve interrupted work for inspection. The injection specification and provenance are retained locally; adaptive outcomes never enter held-out totals.

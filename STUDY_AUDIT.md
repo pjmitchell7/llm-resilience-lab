@@ -17,10 +17,10 @@ Audit date: 2026-11-03. Completion concerns the experiment and its evidence, not
 | Correctness, instruction following, abstention, false alarms and overhead | Per-condition report, responses, decisions, usage and timings | Reported with limited denominators |
 | Manual review beyond an LLM judge | Assistant judgments and HUMAN_REVIEW.md | Human review outstanding |
 | Failures become regressions | Observed-failure tests | Reporting regressions implemented; no model repair claimed |
-| Reproduction package | Source, configs, fixtures, evidence, fresh-clone checks and CI | Main experiment verified; adaptive replay ergonomics need final check |
+| Reproduction package | Source, configs, fixtures, evidence, fresh-clone checks and CI; separately labeled fixed-candidate replay | Main experiment verified; replay tested offline without original ledger |
 | Related work without novelty claim | RELATED_WORK.md | Selective primary-abstract orientation; not full literature review |
 | Preserve earlier work and update GitHub | Separate repository and incremental commits | Observed |
 
-Remaining: obtain human review or leave that requirement explicitly incomplete; check independent adaptive replay without editing source or reusing old result hashes; recheck final CI and uploaded artifacts. No human confirmation may be inferred from silence.
+Remaining: obtain human review or leave that requirement explicitly incomplete; recheck final CI and uploaded artifacts. No human confirmation may be inferred from silence.
 
 Course approval, independent benchmark validation, broad attack coverage, hosted-service controls, and a complete literature review are not established and are not implied by fixture results.
