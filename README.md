@@ -6,6 +6,8 @@ This study uses one local model, fictional technical reports, and mocked read-on
 
 ## What works now
 
+The [frozen v2 comparison](results/revisions-v2-final/REPORT.md) is complete and failed the refusal-reduction gate: both versions unnecessarily abstained on 12/30 answerable attempts and retained 12/12 conflict abstentions. V2 used more input tokens and took longer locally. It is not promoted as an improvement. The goal remains active; the next candidate must address the observed scope and factual-witness failures and use a new final set.
+
 A second safeguard study is active. [The v2 plan](evaluation/V2_PLAN.md) tests whether a fact-focused preflight can reduce unnecessary abstention without losing conflict handling. Original code, frozen configurations, and published results remain preserved. `python run_revision_pair.py --cases fixtures/v2-development.json --output runs/v2-development --max-calls 56` runs one development pass per version. Its separate recorder captures the actual checker version and policy hash; previously observed cases are explicitly development material. The development pass reduced answerable abstentions from 4/10 to 3/10 while retaining 2/2 conflict abstentions; the three adaptive failures persisted. See results/v2-development/REPORT.md for the full limitations. This is not final evidence.
 
 `python check_preservation.py` checks 67 original code/configuration, fixture and result files against the pre-revision commit `21d57b1`. Its portable hashes normalize line endings only; both studies retain their separate raw-byte freeze checks. The manifest is `evaluation/preserved-v1.json`. Tests reject a changed original checker, so preserving v1 is an executable check rather than a release-note assertion.
