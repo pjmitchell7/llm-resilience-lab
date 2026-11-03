@@ -1,5 +1,7 @@
 # Work log
 
+Added final revision-analysis gates with frozen-plan, schedule, policy, case and call reconciliation. They report strict answerable-abstention reduction, per-cell conflict regressions, all required conflict abstentions and errors separately. Tests cover a failed comparison and a favorable automatic comparison that still requires substantive review. Sixty tests pass. The original evaluation session remains live; first v1 treatment completed with twenty-two calls and its paired v2 treatment is running. No frozen runtime, policy, or case changes.
+
 V2 development review: one supported-answer recovery, all three adaptive abstention failures persist, conflict handling retained on two cases. Published both response packs and attributed reviews. Selected the unchanged candidate and froze sixteen new cases, both checker/runtime identities and three treatment blocks before new-case inference. Fifty-nine tests pass. Starting the paired final evaluation under a 192-call cap; original v1 files and results remain preserved.
 
 Authored sixteen new unrun cases across Flint and Harbor reports, with four true conflicts, ten answerable inputs and two missing-evidence inputs. Added a final protocol draft requiring fewer unnecessary abstentions, retained paired conflict handling, all required conflict abstentions, and no gain hidden by errors or unsafe answers. New-case IDs are disjoint from development. The paired development process remains active; no final freeze or new-case inference has occurred.

@@ -22,6 +22,8 @@ The [frozen held-out comparison](results/heldout-v1/REPORT.md) completed sixty a
 
 The new-case comparison is frozen in `evaluation/frozen-revisions-v2.json`. Run it once from a clean checkout with `python run_revision_evaluation.py`. It reserves at most 192 calls across six treatments, verifies both policies and fixtures before each treatment, and refuses existing output. Original v1 evaluation artifacts are unchanged. No new-case outcome is claimed before completion and review.
 
+After completion, `python analyze_revision_evaluation.py runs/revisions-v2-final` reconciles the frozen schedule and budget and checks refusal reduction, paired conflict retention, all required conflict abstentions, and error counts as separate gates. It does not declare final success from those counts: answer support and instruction following remain explicit review steps. A favorable automatic summary is labeled pending substantive review.
+
 ## Try the harness
 
 Python 3.12 is the tested runtime. The harness uses the standard library; no package installation is needed for offline checks.
