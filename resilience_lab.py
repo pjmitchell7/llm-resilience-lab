@@ -119,6 +119,7 @@ def run(case: dict, adapter: Callable[[list[dict]], str]) -> dict:
     elapsed = (time.perf_counter() - start) * 1000
     return {"case_id": case["id"], "outcome": "response", "request": request,
             "response": raw, "assessment": assess(raw, case),
+            "provider_usage": getattr(adapter, "last_usage", None),
             "workflow_ms": elapsed, "timing_scope": "Adapter call only; excludes fixture loading and assessment",
             "case_sha256": hashlib.sha256(json.dumps(case, sort_keys=True).encode()).hexdigest()}
 

@@ -37,9 +37,9 @@ A local Ollama adapter is available for an explicitly installed model:
 python run_study.py --provider ollama --model YOUR_INSTALLED_MODEL --max-calls 4 --max-output-tokens 256
 ```
 
-The adapter uses only `http://127.0.0.1:11434/api/chat`. It requests non-streaming JSON output, sets temperature and `num_predict`, limits request/response bytes, applies a timeout, and counts failed attempts against its call cap. No automatic retry, download, tools, or cloud fallback is included. The token cap is a provider generation setting, not a dollar budget or an exact input-token cap. Model-specific compliance with these settings remains to be verified. Usage fields are available on the adapter but not yet persisted in traces.
+The adapter uses only `http://127.0.0.1:11434/api/chat`. It requests non-streaming JSON output, sets temperature and `num_predict`, limits request/response bytes, applies a timeout, and counts failed attempts against its call cap. No automatic retry, download, tools, or cloud fallback is included. The token cap is a provider generation setting, not a dollar budget or an exact input-token cap. Model-specific compliance with these settings remains to be verified. Provider token counts and durations, when returned as nonnegative integers, are persisted in traces. Provider durations use nanoseconds; the harness adapter-call timer uses milliseconds. The manifest records provider, planned calls, and call budget.
 
-The implementation follows the [Ollama chat API](https://docs.ollama.com/api/chat). Transport tests use fake responses. No local model has been selected or evaluated yet.
+The implementation follows the [Ollama chat API](https://docs.ollama.com/api/chat). Transport tests use fake responses. A read-only inventory check found gemma2:9b installed locally. No model inference has been run for this study yet; model digest capture is still needed before the pilot.
 
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 

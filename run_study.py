@@ -37,6 +37,7 @@ def main():
         parser.error("Commit source changes before recording a study run")
     folder = execute(cases, adapter, model=model, repetitions=args.repetitions,
                      output_root=args.output, code_revision=revision,
+                     provider=args.provider, max_calls=args.max_calls,
                      settings={"temperature": 0.0, "max_output_tokens": args.max_output_tokens})
     print(folder)
 

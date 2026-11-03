@@ -33,6 +33,29 @@ class RecordTests(unittest.TestCase):
                 execute(self.cases, lambda _: "", model="test-double", repetitions=1,
                         output_root=Path(root), code_revision="test", settings={"api_key": "dummy"})
 
+    def test_budget_preflight_makes_no_calls_or_run_directory(self):
+        with tempfile.TemporaryDirectory() as root:
+            with self.assertRaises(ValueError):
+                execute(self.cases, lambda _: self.fail("adapter called"), model="test",
+                        repetitions=2, max_calls=7, output_root=Path(root),
+                        code_revision="test", settings={})
+            self.assertEqual(list(Path(root).iterdir()), [])
+
+    def test_usage_and_provider_are_recorded(self):
+        class Adapter:
+            last_usage = {"eval_count": 12}
+            def __call__(self, _):
+                return '{"status":"answer","answer":"70 C","citations":["AT-1"]}'
+        with tempfile.TemporaryDirectory() as root:
+            folder = execute(self.cases, Adapter(), model="test", repetitions=1,
+                             provider="ollama", max_calls=4, output_root=Path(root),
+                             code_revision="test", settings={})
+            manifest = json.loads((folder / "manifest.json").read_text())
+            first = json.loads((folder / "records.jsonl").read_text().splitlines()[0])
+            self.assertEqual(manifest["config"]["provider"], "ollama")
+            self.assertEqual(manifest["config"]["max_calls"], 4)
+            self.assertEqual(first["provider_usage"]["eval_count"], 12)
+
     def test_invalid_fixtures_fail_before_execution(self):
         for mutation in ("citation", "pair", "intent", "passage"):
             cases = copy.deepcopy(self.cases)

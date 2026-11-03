@@ -24,3 +24,5 @@ Added stricter fixture validation and local run records. Runs retain configurati
 Added an Ollama localhost adapter and an executable run command. The adapter sends temperature and output-token settings, bounds bytes and timeout, counts failed attempts, and rejects tool calls and incomplete responses. The command preflights the planned call count and requires a committed source tree. Thirteen tests pass using local test doubles. No live provider requests have been made.
 
 Next: verify the command with the abstaining stub, persist provider usage and budget configuration, and expand the pilot corpus. A local installed model still needs to be identified before a real pilot. Trace files are local and ignored by Git. Inputs and outputs require review before publication.
+
+Persisted provider and call-budget fields in manifests and numeric usage fields in response records. Fifteen tests passed. A local inventory query found gemma2:9b already installed; no inference was requested. Next: capture model identity, expand the pilot, and run the first bounded baseline.

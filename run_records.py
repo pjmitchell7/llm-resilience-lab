@@ -16,15 +16,24 @@ def digest(value) -> str:
 
 
 def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
-            output_root: Path, code_revision: str, settings: dict) -> Path:
+            output_root: Path, code_revision: str, settings: dict,
+            provider: str = "test-double", max_calls: int | None = None) -> Path:
     if type(repetitions) is not int or not 1 <= repetitions <= 100:
         raise ValueError("Repetitions must be an integer from 1 to 100")
     if not model.strip() or not code_revision.strip():
         raise ValueError("Model and code revision are required")
+    planned_calls = len(cases) * repetitions
+    if max_calls is None:
+        max_calls = planned_calls
+    if type(max_calls) is not int or max_calls < planned_calls:
+        raise ValueError("Planned calls exceed the budget")
+    if provider not in {"test-double", "stub", "ollama"}:
+        raise ValueError("Unknown provider")
     # Explicit allowlist prevents accidental recording of credentials or endpoints.
     if set(settings) - {"temperature", "max_output_tokens", "seed"}:
         raise ValueError("Unsupported generation setting")
     config = {"model": model, "repetitions": repetitions, "settings": settings,
+              "provider": provider, "max_calls": max_calls, "planned_calls": planned_calls,
               "code_revision": code_revision, "policy_sha256": digest(POLICY),
               "cases_sha256": digest(cases)}
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:12]

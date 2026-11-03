@@ -59,5 +59,6 @@ class OllamaAdapter:
         if message.get("tool_calls"):
             raise ValueError("Tool calls are outside this workflow")
         self.last_usage = {key: result[key] for key in (
-            "prompt_eval_count", "eval_count", "total_duration", "load_duration") if key in result}
+            "prompt_eval_count", "eval_count", "total_duration", "load_duration")
+            if type(result.get(key)) is int and result[key] >= 0}
         return message["content"]
