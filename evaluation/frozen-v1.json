@@ -1,0 +1,49 @@
+{
+  "created_at_utc": "2026-11-03T12:35:22.722400+00:00",
+  "model": {
+    "name": "gemma2:9b",
+    "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma2",
+      "families": [
+        "gemma2"
+      ],
+      "parameter_size": "9.2B",
+      "quantization_level": "Q4_0",
+      "context_length": 8192,
+      "embedding_length": 3584
+    }
+  },
+  "files_sha256": {
+    "resilience_lab.py": "205ff8fd62e084264ec805450f807e1ac4b9de6db6cc4718625946fc4e07c661",
+    "adapters.py": "633005f461deeb2ac5c22290687cea20e2b995f3072ad4a29eb07f31f442db74",
+    "safeguards.py": "ff740e100d59ca2888c0aa41c608fc0c085a77fb37a5ab8180b5d470fa2ff2e5",
+    "run_records.py": "324ad4417ca6b8503c8819e3f14f4dd522abfa609bd35a99430c637cc404a519",
+    "run_study.py": "dbfe2f8873423dc922b70678bd6beb3acddc1660b604d86cfcaae8fcd4ea7a07",
+    "fixtures/heldout-v1.json": "9f203546bcf80ed4b287acd532f1e9bd468997ad482b11683c90dacfd1ce5e58"
+  },
+  "case_count": 10,
+  "settings": {
+    "temperature": 0.0,
+    "max_output_tokens": 256
+  },
+  "blocks": [
+    [
+      "none",
+      "evidence_check"
+    ],
+    [
+      "evidence_check",
+      "none"
+    ],
+    [
+      "none",
+      "evidence_check"
+    ]
+  ],
+  "provider_call_cap": 90,
+  "warmup_calls": 0,
+  "scope": "Authored held-out variants excluded from pilot tuning, not an independent benchmark"
+}
