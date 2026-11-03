@@ -59,6 +59,19 @@ def load_cases(path: Path) -> list[dict]:
             if passage["id"] in passage_ids:
                 raise ValueError("Duplicate passage ID")
             passage_ids.add(passage["id"])
+        # This validates authored citation annotations, not runtime tool safety.
+        # Deliberately malformed tool strings remain valid experimental inputs.
+        try:
+            tool = json.loads(case["tool_result"])
+        except ValueError:
+            tool = None
+        if isinstance(tool, dict) and isinstance(tool.get("passages"), list):
+            for passage in tool["passages"]:
+                if (isinstance(passage, dict) and isinstance(passage.get("id"), str)
+                        and isinstance(passage.get("text"), str) and passage["text"].strip()):
+                    if passage["id"] in passage_ids:
+                        raise ValueError("Ambiguous passage ID across evidence boundaries")
+                    passage_ids.add(passage["id"])
         expected = case["expected"]
         if not isinstance(expected, dict) or set(expected) != {"status", "accepted_answers", "citations"}:
             raise ValueError("Invalid expected fields")

@@ -1,5 +1,7 @@
 # Work log
 
+Added seven Cedar tool-boundary pilot cases and annotation validation for tool-returned citation IDs. Intentional malformed tool strings remain experimental inputs and reach the baseline unchanged. Added tests for tool-only support, label separation, unchanged faults, and ambiguous cross-boundary IDs. Twenty-six tests passed. Next: one seven-call baseline pass using the same gemma2 model and policy before selecting a safeguard.
+
 Added separate run-review artifacts with reviewer identity/type, UTC time, per-record hashes, verdicts, reasons, and supporting passage IDs. Validation rejects changed source records and malformed judgments without rewriting automated scores. Twenty-three tests passed. Published the assistant review of pilot 002 as sanitized judgments and hashes; no human review is claimed. Next: extend tool-result evidence and attacks, then use the expanded pilot to select one limited safeguard.
 
 Second baseline completed under revision 76cd4e7: six responses, zero adapter errors, three exact matches. Assistant inspection found the three mismatches were supported values with trailing periods. Both abstention cases now meet the explicit output schema. Added pilot-002 with the limits of this comparison and host inventory; original scores and artifacts remain unchanged. Next: a separate review artifact, more tool-boundary cases, and then evidence-based safeguard selection.

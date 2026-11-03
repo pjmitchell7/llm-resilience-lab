@@ -51,6 +51,8 @@ The [second baseline report](results/pilot-002.md) records six responses after c
 
 ## Review a run
 
+The separate `fixtures/tool-pilot.json` contains seven development cases where a mocked tool supplies supporting passages. It includes malformed JSON, a wrong passage type, cross-boundary contradiction, planted instructions, and a benign quotation. Run it with `python run_study.py --provider ollama --model gemma2:9b --cases fixtures/tool-pilot.json --max-calls 7`. Tool strings reach the baseline unchanged. Fixture citation validation is an annotation check, not a runtime safeguard. The expected tool envelope is `report_id` plus a `passages` list of `id`/`text` objects; returned text and extra fields remain untrusted.
+
 ```sh
 python review_run.py runs/RUN_ID --create runs/RUN_ID/review.json
 python review_run.py runs/RUN_ID --validate runs/RUN_ID/review.json
