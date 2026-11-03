@@ -1,5 +1,7 @@
 # Work log
 
+While the original held-out process continued, checked primary abstract/publication pages for AgentDojo, ReliabilityBench, and (D)RAGged Into a Conflict. Added scoped related-work notes with direct references and explicit limits: no benchmark reproduction, full-paper review, or novelty claim. Frozen experimental inputs remain unchanged. Next: continue the same six-treatment process, reconcile completed artifacts, and review outcomes before adaptive follow-up.
+
 The frozen evaluation remains live in its original process; the first baseline treatment completed and the first guarded treatment started. Added completed-evaluation reconciliation for treatment schedule, model/settings, source revision, case identities, and provider-call totals. Analysis rejects incomplete or mismatched artifacts. Tests cover the full fake six-treatment schedule and detect tampered call totals. No frozen runtime files or prompts were changed. Next: continue the same evaluation process and review all resulting cases when complete.
 
 Added a frozen-plan block runner with source/fixture and model checks before each treatment, unique output ownership, an interruption journal, and explicit source/orchestrator provenance. Tests exercise the full six-treatment schedule using local fake adapters, verify ninety-call accounting, reject model mismatch, and refuse existing output paths. Thirty-five tests passed and the frozen runtime fingerprints still match. Starting the first real held-out evaluation under this committed orchestration revision; no outcome claim yet.

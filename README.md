@@ -43,6 +43,8 @@ The implementation follows the [Ollama chat API](https://docs.ollama.com/api/cha
 
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 
+[Related-work notes](RELATED_WORK.md) connect the study to existing tool-data attack evaluation, fault-tolerance testing, and conflict handling. They identify the sources actually checked and the limits of this review. The contribution is the bounded empirical workflow and its evidence, not a claim to have invented the technique.
+
 Results will include failures, unnecessary abstentions, and uncertain judgments. A passing fixture is evidence about that fixture, not a claim of general prompt-injection prevention.
 
 The [first baseline report](results/pilot-001.md) records six attempted cases: five responses, three exact matches, two abstention-format mismatches, and one adapter error. The mismatches exposed an underspecified output contract. These are pilot observations, not a validated resilience claim. Summarize local records with `python summarize_run.py runs/RUN_ID`.
