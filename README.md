@@ -6,6 +6,8 @@ This study uses one local model, fictional technical reports, and mocked read-on
 
 ## What works now
 
+A second safeguard study is active. [The v2 plan](evaluation/V2_PLAN.md) tests whether a fact-focused preflight can reduce unnecessary abstention without losing conflict handling. Original code, frozen configurations, and published results remain preserved. `python run_revision_pair.py --cases fixtures/v2-development.json --output runs/v2-development --max-calls 56` runs one development pass per version. Its separate recorder captures the actual checker version and policy hash; previously observed cases are explicitly development material. No v2 effectiveness result is available yet.
+
 The [delivery audit](STUDY_AUDIT.md) maps the proposal to evidence and open items. [Reproduction notes](REPRODUCIBILITY.md) and [sandbox boundaries](SECURITY.md) explain verification limits.
 
 The [verification checkpoint](VERIFICATION.md) records fifty passing offline tests from a GitHub checkout, Windows/Linux CI, and uploaded-file readback. The owner delegated final outcome review on 2026-11-03; the initial study deliverable is ready.
