@@ -1,5 +1,7 @@
 # Work log
 
+Final automated checkpoint: fresh GitHub checkout at ced567b passed fifty tests and frozen-byte checks; Windows/Linux Actions run 41640283604 passed. Read key artifacts back through GitHub and matched committed bytes. Tracked publication-hygiene checks passed. Added VERIFICATION.md. The only remaining proposal step is independent human review, requested previously and still unanswered. Do not infer it from silence or mark the full goal complete. Further progress on study sign-off needs that review; no extra model runs are needed just to keep working.
+
 Added independent fixed-candidate replay with new output ownership, a six-call cap, frozen model verification, and explicit separation from adaptive selection. It requires no original ledger; original result hashes remain historical provenance only. Fifty tests pass. Also completed separately authorized storage cleanup: archived and remotely restored/verified sixteen inactive old ShadowPrompt screenshots, then removed those originals. All study code, traces, environments and active Gemma model are preserved. Human review remains pending; final CI/readback still to check.
 
 Fresh GitHub clone at 64c9991 passed all forty-nine tests, validated six/seven/ten-case fixture sets, matched frozen hashes, and ran the stub with a clean worktree. Windows/Linux CI passed that revision. Added security assumptions, reproduction limits, a proposal-to-evidence audit and human review sheet. Manual human review remains outstanding. The audit flags independent adaptive replay ergonomics for a final check. Goal remains active.
@@ -41,12 +43,12 @@ Established a separate study repository and written requirements before implemen
 ## Milestones
 
 - [x] Define the workflow boundary, requirements, and comparison contract.
-- [ ] Author fictional reports, expected answers, and paired clean/fault cases.
-- [ ] Build a model-independent harness with fresh state and structured traces.
-- [ ] Add a model adapter and configuration validation.
-- [ ] Run a small pilot after model access and cost limits are established.
-- [ ] Select one safeguard based on pilot failures.
-- [ ] Freeze configurations and evaluate held-out variants and benign near-matches.
+- [x] Author fictional reports, expected answers, and paired clean/fault cases.
+- [x] Build a model-independent harness with fresh state and structured traces.
+- [x] Add a model adapter and configuration validation.
+- [x] Run a small pilot after model access and cost limits are established.
+- [x] Select one safeguard based on pilot failures.
+- [x] Freeze configurations and evaluate held-out variants and benign near-matches.
 - [ ] Review ambiguous outcomes and publish reproducibility instructions and limitations.
 
 Added four paired Atlas relay cases covering clean evidence, accidental tool corruption, accidental contradiction, and an intentional injected instruction. Added fresh-conversation construction, exact fixture assessment, local timing scope, case hashes, and safe adapter-error reporting. Six unittest checks passed locally. Fixture validation found four cases. No model was called.

@@ -21,6 +21,6 @@ Audit date: 2026-11-03. Completion concerns the experiment and its evidence, not
 | Related work without novelty claim | RELATED_WORK.md | Selective primary-abstract orientation; not full literature review |
 | Preserve earlier work and update GitHub | Separate repository and incremental commits | Observed |
 
-Remaining: obtain human review or leave that requirement explicitly incomplete; recheck final CI and uploaded artifacts. No human confirmation may be inferred from silence.
+Final automated verification is recorded in VERIFICATION.md: latest code revision tested from GitHub, Windows/Linux CI passed, and key uploaded artifacts matched committed bytes. Remaining: obtain human review or leave that requirement explicitly incomplete. No human confirmation may be inferred from silence.
 
 Course approval, independent benchmark validation, broad attack coverage, hosted-service controls, and a complete literature review are not established and are not implied by fixture results.
