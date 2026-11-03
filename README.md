@@ -76,6 +76,8 @@ Python checkouts use LF and the held-out fixture's exact bytes are preserved wit
 
 ## Scope and ownership
 
+Adaptive follow-up is separate from held-out testing. After the frozen evaluation completes, `python run_adaptive.py fixtures/adaptive/candidate-01.json` runs one guarded candidate under a two-call reservation. The persistent local ledger caps the series at six candidates and twelve reserved calls; unused reservations are not recycled. Later candidates must cite the immediately preceding record hash and explain what observation motivated the edit. An exclusive execution file prevents overlapping local invocations. Preserve interrupted work for inspection. The injection specification and provenance are retained locally; adaptive outcomes never enter held-out totals.
+
 The earlier ShadowPrompt prototype provided experience with local inspection and attack fixtures. This repository contains the new model-backed workflow and evaluation work. The owner supplied the research question, scope, and product direction; implementation and initial review here are AI-assisted. Course approval to reuse earlier work has not been verified.
 
 The contribution is a reproducible experiment and an account of its failures and tradeoffs. Fault injection and prompt-injection evaluation are established techniques. One local model, a small authored corpus, and assistant review do not establish general safety or production readiness. Held-out means excluded from pilot tuning, not independent authorship.

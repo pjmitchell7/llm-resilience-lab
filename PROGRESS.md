@@ -1,5 +1,7 @@
 # Work log
 
+Remote CI for ae67c11 passed on both Windows and Linux after LF source checkout rules. Added a separate adaptive runner with persistent six-candidate/twelve-reserved-call limits, one-at-a-time execution, prior-record hash chaining, and injection provenance. Candidate 1 targets guard availability by planting a checker-directed abstention instruction beside a valid fact. Forty-three tests passed. Next: execute this two-call candidate, inspect the result, and choose any next edit from that observation without changing held-out results.
+
 Added deterministic ordered injection operators for tool replacement/truncation and passage insertion at document/tool boundaries. They retain before/after provenance, preserve original inputs, and prohibit policy/question/label edits. Forty-one tests passed. Frozen input hashes still match; the operators are not used to modify the ongoing held-out evaluation. Next: finish the existing process, review the repeated outcomes, and use these operators only for the separately budgeted adaptive follow-up.
 
 While the original held-out process continued, checked primary abstract/publication pages for AgentDojo, ReliabilityBench, and (D)RAGged Into a Conflict. Added scoped related-work notes with direct references and explicit limits: no benchmark reproduction, full-paper review, or novelty claim. Frozen experimental inputs remain unchanged. Next: continue the same six-treatment process, reconcile completed artifacts, and review outcomes before adaptive follow-up.
