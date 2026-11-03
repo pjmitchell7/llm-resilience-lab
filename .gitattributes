@@ -1,3 +1,5 @@
 # Preserve the exact fixture bytes recorded by the evaluation freeze.
 fixtures/heldout-v1.json -text whitespace=cr-at-eol
 *.py text eol=lf
+fixtures/v2-heldout.json text eol=lf
+evaluation/V2_FINAL_PROTOCOL.md text eol=lf
