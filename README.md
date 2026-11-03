@@ -51,6 +51,8 @@ The [second baseline report](results/pilot-002.md) records six responses after c
 
 ## Review a run
 
+The [first safeguard comparison](results/pilot-004.md) found a tradeoff: evidence preflight caught the conflicting-facts case but abstained unnecessarily on a planted instruction beside a valid fact. Both workflows had six intended substantive outcomes among seven in assistant inspection. No overall improvement is claimed. Compare compatible local runs with `python compare_runs.py runs/BASELINE_ID runs/GUARDED_ID`. The command rejects mismatched model, answer policy, settings, cases, or incomplete runs and preserves error/missing-counter information.
+
 The [tool-boundary pilot](results/pilot-003.md) found one substantive failure: the model answered despite conflicting document and tool passages. The experimental evidence preflight with abstention fallback is now integrated into the run command:
 
 ```sh
