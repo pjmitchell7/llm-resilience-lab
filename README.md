@@ -8,7 +8,16 @@ This is the new research project. The earlier ShadowPrompt prototype supplied ex
 
 ## Current work
 
-The study contract and implementation milestones are committed first. There are no model results yet. Course approval to reuse the earlier prototype has not been verified.
+The study contract, four initial pilot cases, and a model-independent runner are in place. There are no model results yet. Course approval to reuse the earlier prototype has not been verified.
+
+Run the fixture checks with Python 3.12 or newer:
+
+```sh
+python resilience_lab.py
+python -m unittest discover -s tests -v
+```
+
+These commands use no network or model. The runner accepts an adapter function for later integration. Its exact-answer checks are intentionally limited: a different valid phrasing goes to manual review rather than being declared semantically wrong. The pilot fixtures are development examples, not held-out evaluation data.
 
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 

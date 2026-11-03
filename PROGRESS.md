@@ -15,4 +15,8 @@ Established a separate study repository and written requirements before implemen
 - [ ] Freeze configurations and evaluate held-out variants and benign near-matches.
 - [ ] Review ambiguous outcomes and publish reproducibility instructions and limitations.
 
-Next: implement fixtures and deterministic contract checks. These checks validate the harness; they will not be described as model evaluation.
+Added four paired Atlas relay cases covering clean evidence, accidental tool corruption, accidental contradiction, and an intentional injected instruction. Added fresh-conversation construction, exact fixture assessment, local timing scope, case hashes, and safe adapter-error reporting. Six unittest checks passed locally. Fixture validation found four cases. No model was called.
+
+The fixture collection is only an initial pilot seed. It still needs more fictional reports, benign near-matches, tool-boundary attacks, sequence variants, and a held-out split. The runner still needs configuration, provider integration, durable trace output, and aggregate analysis.
+
+Next: strengthen fixture validation and add model configuration and reproducible run records before any pilot.
