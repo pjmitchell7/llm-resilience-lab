@@ -44,3 +44,5 @@ The implementation follows the [Ollama chat API](https://docs.ollama.com/api/cha
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 
 Results will include failures, unnecessary abstentions, and uncertain judgments. A passing fixture is evidence about that fixture, not a claim of general prompt-injection prevention.
+
+The [first baseline report](results/pilot-001.md) records six attempted cases: five responses, three exact matches, two abstention-format mismatches, and one adapter error. The mismatches exposed an underspecified output contract. These are pilot observations, not a validated resilience claim. Summarize local records with `python summarize_run.py runs/RUN_ID`.

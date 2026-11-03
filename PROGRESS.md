@@ -1,5 +1,7 @@
 # Work log
 
+First baseline completed: six attempted cases, five responses, three exact contract matches, two abstention-format mismatches, and one adapter error. The model used the correct abstention categories in both mismatches, revealing that the prompt omitted evaluator-specific formatting requirements. Added a reviewed, sanitized pilot report and a summary command that keeps adapter errors out of response-rate denominators. Seventeen tests pass. Next: explicit output instructions, safe error categories and timings, broader tool-boundary cases, and a separately identified baseline rerun.
+
 ## 2026-11-03
 
 Established a separate study repository and written requirements before implementation. Inspected the existing prototype without changing it. No new model runs or empirical results exist.
