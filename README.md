@@ -19,7 +19,27 @@ python -m unittest discover -s tests -v
 
 These commands use no network or model. The runner accepts an adapter function for later integration. Its exact-answer checks are intentionally limited: a different valid phrasing goes to manual review rather than being declared semantically wrong. The pilot fixtures are development examples, not held-out evaluation data.
 
-`run_records.execute` writes a unique directory under a caller-selected output root. Use the ignored `runs/` directory for local artifacts. A manifest records configuration and policy hashes, case hashes, environment, repetitions, execution order, and completion status. Responses and assessments are JSON Lines. There is no live provider adapter yet, so these records currently support harness tests only. Recorded model settings must be enforced by the future adapter. Review model inputs and outputs before sharing a run.
+`run_records.execute` writes a unique directory under a caller-selected output root. Use the ignored `runs/` directory for local artifacts. A manifest records configuration and policy hashes, case hashes, environment, repetitions, execution order, and completion status. Responses and assessments are JSON Lines. Review model inputs and outputs before sharing a run.
+
+## Run command
+
+From a clean committed checkout, exercise recording without a model:
+
+```sh
+python run_study.py --provider stub --max-calls 4
+```
+
+The stub always abstains. Its outputs test plumbing and must never be reported as model results.
+
+A local Ollama adapter is available for an explicitly installed model:
+
+```sh
+python run_study.py --provider ollama --model YOUR_INSTALLED_MODEL --max-calls 4 --max-output-tokens 256
+```
+
+The adapter uses only `http://127.0.0.1:11434/api/chat`. It requests non-streaming JSON output, sets temperature and `num_predict`, limits request/response bytes, applies a timeout, and counts failed attempts against its call cap. No automatic retry, download, tools, or cloud fallback is included. The token cap is a provider generation setting, not a dollar budget or an exact input-token cap. Model-specific compliance with these settings remains to be verified. Usage fields are available on the adapter but not yet persisted in traces.
+
+The implementation follows the [Ollama chat API](https://docs.ollama.com/api/chat). Transport tests use fake responses. No local model has been selected or evaluated yet.
 
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 
