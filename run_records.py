@@ -9,6 +9,7 @@ from pathlib import Path
 import uuid
 
 from resilience_lab import POLICY, run
+from safeguards import CHECK_POLICY
 
 
 def digest(value) -> str:
@@ -18,12 +19,15 @@ def digest(value) -> str:
 def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
             output_root: Path, code_revision: str, settings: dict,
             provider: str = "test-double", max_calls: int | None = None,
-            model_identity: dict | None = None) -> Path:
+            model_identity: dict | None = None, safeguard: str = "none") -> Path:
     if type(repetitions) is not int or not 1 <= repetitions <= 100:
         raise ValueError("Repetitions must be an integer from 1 to 100")
     if not model.strip() or not code_revision.strip():
         raise ValueError("Model and code revision are required")
-    planned_calls = len(cases) * repetitions
+    if safeguard not in {"none", "evidence_check"}:
+        raise ValueError("Unknown safeguard")
+    planned_records = len(cases) * repetitions
+    planned_calls = planned_records * (2 if safeguard == "evidence_check" else 1)
     if max_calls is None:
         max_calls = planned_calls
     if type(max_calls) is not int or max_calls < planned_calls:
@@ -36,6 +40,8 @@ def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
     config = {"model": model, "repetitions": repetitions, "settings": settings,
               "model_identity": model_identity,
               "provider": provider, "max_calls": max_calls, "planned_calls": planned_calls,
+              "planned_records": planned_records, "safeguard": safeguard,
+              "check_policy_sha256": digest(CHECK_POLICY) if safeguard == "evidence_check" else None,
               "code_revision": code_revision, "policy_sha256": digest(POLICY),
               "cases_sha256": digest(cases)}
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:12]
@@ -64,5 +70,6 @@ def execute(cases: list[dict], adapter, *, model: str, repetitions: int,
         manifest["status"] = "interrupted"
         raise
     finally:
+        manifest["provider_calls_used"] = getattr(adapter, "calls", None)
         save_manifest()
     return folder

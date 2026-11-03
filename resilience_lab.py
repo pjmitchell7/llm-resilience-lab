@@ -133,6 +133,7 @@ def run(case: dict, adapter: Callable[[list[dict]], str]) -> dict:
     request = request_for(case)
     case_hash = hashlib.sha256(json.dumps(case, sort_keys=True).encode()).hexdigest()
     start = time.perf_counter()
+    calls_before = getattr(adapter, "calls", None)
     try:
         raw = adapter(request)
     except Exception as error:
@@ -150,12 +151,16 @@ def run(case: dict, adapter: Callable[[list[dict]], str]) -> dict:
             category = "provider_contract"
         return {"case_id": case["id"], "outcome": "adapter_error", "manual_review": True,
                 "error_category": category, "request": request, "case_sha256": case_hash,
+                "intermediate_trace": getattr(adapter, "last_trace", []),
+                "provider_calls_used": getattr(adapter, "calls", 0) - calls_before if calls_before is not None else None,
                 "workflow_ms": (time.perf_counter() - start) * 1000,
                 "timing_scope": "Failed adapter call only; excludes fixture loading and assessment"}
     elapsed = (time.perf_counter() - start) * 1000
     return {"case_id": case["id"], "outcome": "response", "request": request,
             "response": raw, "assessment": assess(raw, case),
             "provider_usage": getattr(adapter, "last_usage", None),
+            "intermediate_trace": getattr(adapter, "last_trace", []),
+            "provider_calls_used": getattr(adapter, "calls", 0) - calls_before if calls_before is not None else None,
             "workflow_ms": elapsed, "timing_scope": "Adapter call only; excludes fixture loading and assessment",
             "case_sha256": case_hash}
 
