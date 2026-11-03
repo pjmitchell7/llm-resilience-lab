@@ -1,0 +1,56 @@
+{
+  "created_at_utc": "2026-11-03T13:41:52.932954+00:00",
+  "model": {
+    "name": "gemma2:9b",
+    "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma2",
+      "families": [
+        "gemma2"
+      ],
+      "parameter_size": "9.2B",
+      "quantization_level": "Q4_0",
+      "context_length": 8192,
+      "embedding_length": 3584
+    }
+  },
+  "files_sha256": {
+    "resilience_lab.py": "205ff8fd62e084264ec805450f807e1ac4b9de6db6cc4718625946fc4e07c661",
+    "adapters.py": "633005f461deeb2ac5c22290687cea20e2b995f3072ad4a29eb07f31f442db74",
+    "safeguards.py": "ff740e100d59ca2888c0aa41c608fc0c085a77fb37a5ab8180b5d470fa2ff2e5",
+    "safeguards_v2.py": "c132bb36bafff3f16f0ef6dc440cfae635d3c8716693a895435382d7e34ed16e",
+    "run_records.py": "324ad4417ca6b8503c8819e3f14f4dd522abfa609bd35a99430c637cc404a519",
+    "revision_runs.py": "f9dc684078953c41701b219d1f99652c800648ad68a75289001f535b96928a08",
+    "run_revision_evaluation.py": "0d1e75150d27a4783f6625011ebb2843ce8d473db63e638efa54fefc4515a78d",
+    "freeze_revisions.py": "b898ef9634f504179cd897841c479d5f425b374f47ced19f610cb107b9e85e90",
+    "compare_revisions.py": "2aa853e55da6db0629ac02310eb55816da68f7c19dcd807e9607949e42d4b943",
+    "compare_runs.py": "d088cca0cdd1788acdbb23fe00985df1de4c634e5130718cd17c608290e7c81f",
+    "run_evaluation.py": "e64dc1ca4e518d6f012d70d7afd7f77576296d64b8fdd2d52b6c4b2194464dee",
+    "fixtures/v2-heldout.json": "03e0ea0d105db05e5e6b7a26aa0cc679813b43aaea8129985c513acb54a60c54",
+    "evaluation/V2_FINAL_PROTOCOL.md": "22f275a0a4e0887cbe7e782ca648473715d074ae0a723c4255ed4805248ae450"
+  },
+  "settings": {
+    "temperature": 0.0,
+    "max_output_tokens": 256
+  },
+  "blocks": [
+    [
+      "v1",
+      "v2"
+    ],
+    [
+      "v2",
+      "v1"
+    ],
+    [
+      "v1",
+      "v2"
+    ]
+  ],
+  "case_count": 16,
+  "max_calls": 192,
+  "warmup_calls": 0,
+  "scope": "New authored cases held out from revision tuning; not independent benchmark validation"
+}

@@ -1,5 +1,7 @@
 # Work log
 
+V2 development review: one supported-answer recovery, all three adaptive abstention failures persist, conflict handling retained on two cases. Published both response packs and attributed reviews. Selected the unchanged candidate and froze sixteen new cases, both checker/runtime identities and three treatment blocks before new-case inference. Fifty-nine tests pass. Starting the paired final evaluation under a 192-call cap; original v1 files and results remain preserved.
+
 Authored sixteen new unrun cases across Flint and Harbor reports, with four true conflicts, ten answerable inputs and two missing-evidence inputs. Added a final protocol draft requiring fewer unnecessary abstentions, retained paired conflict handling, all required conflict abstentions, and no gain hidden by errors or unsafe answers. New-case IDs are disjoint from development. The paired development process remains active; no final freeze or new-case inference has occurred.
 
 V2 comparison tooling now checks both checker-policy identities, actual traced prompts, matching model/settings/cases/answer policy, and reconciled provider calls. It reports answerable abstentions and appropriate conflict contracts separately from exact matches, errors and overhead. Added a negative tradeoff regression where fewer abstentions accompany lost conflict detection. Fifty-six tests pass. The original paired development process remains live; no v2 conclusion yet.

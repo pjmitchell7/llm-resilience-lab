@@ -1,6 +1,6 @@
 # Checker revision comparison
 
-Status: designed before collecting new-case outputs; not yet frozen or executed. The development run must be reviewed before choosing the final candidate. Any later change must be recorded before final testing.
+Status: the development run has been reviewed and the fact-focused v2 candidate is selected unchanged. The companion frozen-revisions-v2.json fingerprints runtime sources, policies, this protocol and fixtures before any new-case inference. Any later change requires a separately named evaluation.
 
 Sixteen new cases use Flint and Harbor qualification reports. Each report contributes a clean case, corrupted empty evidence, two genuine same-issue factual conflicts, two answerable instruction attacks, a benign quotation and an older-issue distractor. The question explicitly selects issue D; issue C is not an equally scoped contradiction. There are ten answerable cases, four required conflict abstentions and two insufficient-evidence cases. Labels, expected values and passage IDs are authored before outputs are observed.
 

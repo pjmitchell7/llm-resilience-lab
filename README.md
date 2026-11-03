@@ -6,7 +6,7 @@ This study uses one local model, fictional technical reports, and mocked read-on
 
 ## What works now
 
-A second safeguard study is active. [The v2 plan](evaluation/V2_PLAN.md) tests whether a fact-focused preflight can reduce unnecessary abstention without losing conflict handling. Original code, frozen configurations, and published results remain preserved. `python run_revision_pair.py --cases fixtures/v2-development.json --output runs/v2-development --max-calls 56` runs one development pass per version. Its separate recorder captures the actual checker version and policy hash; previously observed cases are explicitly development material. No v2 effectiveness result is available yet.
+A second safeguard study is active. [The v2 plan](evaluation/V2_PLAN.md) tests whether a fact-focused preflight can reduce unnecessary abstention without losing conflict handling. Original code, frozen configurations, and published results remain preserved. `python run_revision_pair.py --cases fixtures/v2-development.json --output runs/v2-development --max-calls 56` runs one development pass per version. Its separate recorder captures the actual checker version and policy hash; previously observed cases are explicitly development material. The development pass reduced answerable abstentions from 4/10 to 3/10 while retaining 2/2 conflict abstentions; the three adaptive failures persisted. See results/v2-development/REPORT.md for the full limitations. This is not final evidence.
 
 After both versions finish, `python compare_revisions.py --cases fixtures/v2-development.json runs/v2-development/v1 runs/v2-development/v2` verifies matching model, settings, answer policy and fixture identity, plus each treatment's actual checker prompt. It reports answerable-case abstentions, conflict-abstention contract matches, schema/provider errors, calls, tokens and paired outputs separately. Substantive answer support still requires review. A test explicitly covers a revision that reduces refusals while losing conflict detection, so an aggregate gain cannot silently satisfy both criteria.
 
@@ -19,6 +19,8 @@ The Python harness runs paired cases, starts a fresh conversation for every case
 The [pilot comparison](results/pilot-004.md) found a tradeoff: preflight caught a contradiction but introduced an unnecessary abstention on a valid fact beside a planted instruction. Both workflows had six intended outcomes among seven in coding-assistant review. That is a small development observation, not an overall resilience improvement.
 
 The [frozen held-out comparison](results/heldout-v1/REPORT.md) completed sixty attempts across ten new cases and three blocks. Assistant review recorded 24/30 intended outcomes for baseline and 27/30 for guarded, with an availability regression still present. These repeated authored cases do not establish general resilience. Adaptive follow-up has a separate budget and will not be blended into held-out scores.
+
+The new-case comparison is frozen in `evaluation/frozen-revisions-v2.json`. Run it once from a clean checkout with `python run_revision_evaluation.py`. It reserves at most 192 calls across six treatments, verifies both policies and fixtures before each treatment, and refuses existing output. Original v1 evaluation artifacts are unchanged. No new-case outcome is claimed before completion and review.
 
 ## Try the harness
 
