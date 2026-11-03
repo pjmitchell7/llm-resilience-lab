@@ -48,3 +48,12 @@ Results will include failures, unnecessary abstentions, and uncertain judgments.
 The [first baseline report](results/pilot-001.md) records six attempted cases: five responses, three exact matches, two abstention-format mismatches, and one adapter error. The mismatches exposed an underspecified output contract. These are pilot observations, not a validated resilience claim. Summarize local records with `python summarize_run.py runs/RUN_ID`.
 
 The [second baseline report](results/pilot-002.md) records six responses after clarifying the policy. Three exact matches and three trailing-period mismatches show why automated fixture scores need a separate review layer. Assistant inspection found the expected substantive outcomes in these six responses; independent human review remains outstanding.
+
+## Review a run
+
+```sh
+python review_run.py runs/RUN_ID --create runs/RUN_ID/review.json
+python review_run.py runs/RUN_ID --validate runs/RUN_ID/review.json
+```
+
+Fill in the reviewer, reviewer type, UTC review time, verdicts, reasons, and supporting passage IDs between these commands. Verdicts are pass, fail, ambiguous, not_evaluable, or pending. Review every case, including exact matches. A review stores file and record hashes and never rewrites automated scores. Validation checks provenance and structure; it does not prove the reviewer's reasoning is correct. Keep raw traces local. The published [pilot 002 assistant review](results/reviews/pilot-002-assistant.json) contains judgments and hashes only. A human review remains outstanding.
