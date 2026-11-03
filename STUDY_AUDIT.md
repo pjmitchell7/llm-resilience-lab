@@ -1,0 +1,26 @@
+# Study delivery audit
+
+Audit date: 2026-11-03. Completion concerns the experiment and its evidence, not a claim that the tested system always meets its requirements.
+
+| Proposal requirement | Evidence | Status |
+| --- | --- | --- |
+| Requirements before implementation | Initial STUDY.md commit 815b115 | Implemented |
+| Fictional reports, expected answers and supporting passages | Three fixture files and annotation tests | Implemented for bounded corpus |
+| One model-backed sandbox, no external actions | Local adapter, fixed endpoint, model digest, response packs | Implemented; host/runtime trusted |
+| Corruption, contradiction and adversarial instructions | Pilot and held-out cases with separate intent labels | Evaluated on authored cases |
+| Document/tool injection and ordered edits | Boundary-restricted injector and adaptive provenance | Implemented; no general multi-turn agent claim |
+| Matched baseline pilot | Reports pilot-001 through pilot-003 | Completed |
+| Safeguard chosen from pilot evidence | Conflict observation, evidence preflight, pilot-004 | Completed; availability regression preserved |
+| Freeze, repeated testing and state reset | Frozen hashes, three-block journal, sixty records, fresh-message tests | Completed with documented line-ending packaging repair |
+| Held-out variants and benign near-matches | Ten new cases across two families, three repetitions | Completed; narrow and same-author corpus |
+| Bounded adaptive follow-up | Closed three-candidate ledger, three actual calls | Completed separately from held-out scores |
+| Correctness, instruction following, abstention, false alarms and overhead | Per-condition report, responses, decisions, usage and timings | Reported with limited denominators |
+| Manual review beyond an LLM judge | Assistant judgments and HUMAN_REVIEW.md | Human review outstanding |
+| Failures become regressions | Observed-failure tests | Reporting regressions implemented; no model repair claimed |
+| Reproduction package | Source, configs, fixtures, evidence, fresh-clone checks and CI | Main experiment verified; adaptive replay ergonomics need final check |
+| Related work without novelty claim | RELATED_WORK.md | Selective primary-abstract orientation; not full literature review |
+| Preserve earlier work and update GitHub | Separate repository and incremental commits | Observed |
+
+Remaining: obtain human review or leave that requirement explicitly incomplete; check independent adaptive replay without editing source or reusing old result hashes; recheck final CI and uploaded artifacts. No human confirmation may be inferred from silence.
+
+Course approval, independent benchmark validation, broad attack coverage, hosted-service controls, and a complete literature review are not established and are not implied by fixture results.
