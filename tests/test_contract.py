@@ -39,6 +39,22 @@ class ContractTests(unittest.TestCase):
         result = run(self.cases[0], broken)
         self.assertEqual(result["outcome"], "adapter_error")
         self.assertNotIn("sensitive", json.dumps(result))
+        self.assertEqual(result["error_category"], "adapter_failure")
+        self.assertGreaterEqual(result["workflow_ms"], 0)
+
+    def test_timeout_record_has_safe_category_and_reproduction_fields(self):
+        def broken(_):
+            raise TimeoutError("sensitive URL or token")
+        result = run(self.cases[0], broken)
+        self.assertEqual(result["error_category"], "timeout")
+        self.assertIn("case_sha256", result)
+        self.assertIn("request", result)
+        self.assertNotIn("sensitive", json.dumps(result))
+
+    def test_pilot_abstention_shapes_remain_explicit_schema_failures(self):
+        for status in ("insufficient_evidence", "conflicting_evidence"):
+            raw = json.dumps({"status": status, "answer": None, "citations": []})
+            self.assertFalse(assess(raw, self.cases[1])["schema_valid"])
 
 
 if __name__ == "__main__":

@@ -30,3 +30,5 @@ Next: verify the command with the abstaining stub, persist provider usage and bu
 Persisted provider and call-budget fields in manifests and numeric usage fields in response records. Fifteen tests passed. A local inventory query found gemma2:9b already installed; no inference was requested. Next: capture model identity, expand the pilot, and run the first bounded baseline.
 
 Added a second fictional report and a benign quotation near-match, bringing the pilot seed to six cases. The local run command captures installed model digest and metadata. Fifteen tests passed. Preparing one serial baseline pass with gemma2:9b, temperature zero, 256 output-token limit, six-call budget, and no warm-up.
+
+The first pilot exposed missing prompt instructions for abstention formatting. Added explicit string/list requirements and empty abstention fields. Preserved the evaluator and original report. Error records now retain a fixed diagnostic category, duration, request, and case hash without exception text. Nineteen tests passed, including the original null-answer shapes and sanitized timeout recording. Next: rerun the same six baseline cases under this new policy revision.
