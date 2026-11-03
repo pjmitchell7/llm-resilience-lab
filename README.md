@@ -52,6 +52,8 @@ The adapter uses only `http://127.0.0.1:11434/api/chat`, following the [Ollama c
 
 Run artifacts stay under ignored `runs/` directories. They contain fictional inputs, responses, usage, timings, and provenance. Review them before sharing. Provider durations are nanoseconds; harness adapter-call durations are milliseconds and exclude fixture loading and assessment. No latency SLA or general detection rate is claimed.
 
+The published held-out and adaptive result directories also contain response-only evidence packs. These let readers inspect final answers and checker decisions against the fixture passages without uploading full request traces. `python export_responses.py runs/RUN_ID OUTPUT.json` prepares a pack using an explicit field allowlist. It retains response text and is not a secret-redaction tool; review its exact contents before publishing. Original record hashes link packs to the separately published review references, but do not independently authenticate a model provider.
+
 ```sh
 python summarize_run.py runs/RUN_ID
 python compare_runs.py runs/BASELINE_ID runs/GUARDED_ID
