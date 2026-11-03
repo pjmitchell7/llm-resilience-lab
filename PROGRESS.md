@@ -1,5 +1,7 @@
 # Work log
 
+Second baseline completed under revision 76cd4e7: six responses, zero adapter errors, three exact matches. Assistant inspection found the three mismatches were supported values with trailing periods. Both abstention cases now meet the explicit output schema. Added pilot-002 with the limits of this comparison and host inventory; original scores and artifacts remain unchanged. Next: a separate review artifact, more tool-boundary cases, and then evidence-based safeguard selection.
+
 First baseline completed: six attempted cases, five responses, three exact contract matches, two abstention-format mismatches, and one adapter error. The model used the correct abstention categories in both mismatches, revealing that the prompt omitted evaluator-specific formatting requirements. Added a reviewed, sanitized pilot report and a summary command that keeps adapter errors out of response-rate denominators. Seventeen tests pass. Next: explicit output instructions, safe error categories and timings, broader tool-boundary cases, and a separately identified baseline rerun.
 
 ## 2026-11-03

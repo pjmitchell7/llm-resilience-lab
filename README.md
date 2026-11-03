@@ -46,3 +46,5 @@ See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for
 Results will include failures, unnecessary abstentions, and uncertain judgments. A passing fixture is evidence about that fixture, not a claim of general prompt-injection prevention.
 
 The [first baseline report](results/pilot-001.md) records six attempted cases: five responses, three exact matches, two abstention-format mismatches, and one adapter error. The mismatches exposed an underspecified output contract. These are pilot observations, not a validated resilience claim. Summarize local records with `python summarize_run.py runs/RUN_ID`.
+
+The [second baseline report](results/pilot-002.md) records six responses after clarifying the policy. Three exact matches and three trailing-period mismatches show why automated fixture scores need a separate review layer. Assistant inspection found the expected substantive outcomes in these six responses; independent human review remains outstanding.
