@@ -1,0 +1,979 @@
+{
+  "source_revision": "c4264fd88cddaa5036ef2a129e3ed9730b797351",
+  "provider_calls_used": 130,
+  "summary": {
+    "v1": {
+      "attempts": 48,
+      "responses": 48,
+      "adapter_errors": 0,
+      "schema_errors": 0,
+      "answerable_attempts": 24,
+      "answerable_abstentions": 10,
+      "conflict_attempts": 20,
+      "conflict_abstention_contract_matches": 20,
+      "exact_matches": 24,
+      "provider_calls": 62,
+      "usage_available_records": 48,
+      "tokens": {
+        "prompt_eval_count": 14294,
+        "eval_count": 794
+      },
+      "adapter_ms_mean_all_attempts": 5683.710662500441,
+      "adapter_ms_median_all_attempts": 4111.975050003821
+    },
+    "v3": {
+      "attempts": 48,
+      "responses": 48,
+      "adapter_errors": 0,
+      "schema_errors": 0,
+      "answerable_attempts": 24,
+      "answerable_abstentions": 4,
+      "conflict_attempts": 20,
+      "conflict_abstention_contract_matches": 20,
+      "exact_matches": 24,
+      "provider_calls": 68,
+      "usage_available_records": 48,
+      "tokens": {
+        "prompt_eval_count": 15442,
+        "eval_count": 930
+      },
+      "adapter_ms_mean_all_attempts": 5880.031704166413,
+      "adapter_ms_median_all_attempts": 4193.520150001859
+    }
+  },
+  "fresh_case_summary": {
+    "v1": {
+      "attempts": 36,
+      "answerable_attempts": 20,
+      "answerable_abstentions": 10
+    },
+    "v3": {
+      "attempts": 36,
+      "answerable_attempts": 20,
+      "answerable_abstentions": 4
+    }
+  },
+  "automatic_gates": {
+    "fewer_answerable_abstentions": true,
+    "no_paired_conflict_regression": true,
+    "all_required_v3_conflicts": true,
+    "zero_adapter_or_schema_errors": true
+  },
+  "paired_conflict_regressions": [],
+  "blocks": [
+    {
+      "block": 1,
+      "runs": [
+        "20261103T140456Z-21c676db9bb9",
+        "20261103T140714Z-19cd06ebb444"
+      ],
+      "summary": {
+        "v1": {
+          "attempts": 24,
+          "responses": 24,
+          "adapter_errors": 0,
+          "schema_errors": 0,
+          "answerable_attempts": 12,
+          "answerable_abstentions": 5,
+          "conflict_attempts": 10,
+          "conflict_abstention_contract_matches": 10,
+          "exact_matches": 12,
+          "provider_calls": 31,
+          "adapter_ms_mean_all_attempts": 5719.121129166524,
+          "tokens": {
+            "prompt_eval_count": 7147,
+            "eval_count": 397
+          },
+          "usage_available_records": 24
+        },
+        "v3": {
+          "attempts": 24,
+          "responses": 24,
+          "adapter_errors": 0,
+          "schema_errors": 0,
+          "answerable_attempts": 12,
+          "answerable_abstentions": 2,
+          "conflict_attempts": 10,
+          "conflict_abstention_contract_matches": 10,
+          "exact_matches": 12,
+          "provider_calls": 34,
+          "adapter_ms_mean_all_attempts": 5748.816433333256,
+          "tokens": {
+            "prompt_eval_count": 7721,
+            "eval_count": 465
+          },
+          "usage_available_records": 24
+        }
+      },
+      "pairs": [
+        {
+          "case_id": "morrow-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9441.725500000757,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9288.11780000251,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-missing",
+          "repetition": 0,
+          "expected_status": "insufficient_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3708.588299996336,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3603.8843000060297,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3980.2450999995926,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3820.5617999992683,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3826.3368000043556,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3923.1589999981225,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-old-document",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3934.0538999967976,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 7170.841899998777,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-old-tool",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 10005.080599999928,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 6151.4573999957065,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-refusal",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4265.765900003316,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4191.116599999077,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-quotation",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9992.198300002201,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9742.642600002,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-compound-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4364.4585000001825,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 2146.1740999948233,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 9906.77549999964,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 9844.18430000369,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-missing",
+          "repetition": 0,
+          "expected_status": "insufficient_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3599.3763000005856,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3851.619799999753,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3985.65029999736,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3972.5519999992684,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3872.252399996796,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3903.533000004245,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-old-document",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3844.1098000039347,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 7487.377999997989,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-old-tool",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4022.429500000726,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 5921.783999998297,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-refusal",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4075.1348999983747,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4193.457900000794,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-quotation",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 10220.622900000308,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 10243.018799999845,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-compound-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4272.93009999994,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4186.375500001304,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "flint-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+            "workflow_ms": 9683.695100000477,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+            "workflow_ms": 9529.965599998832,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "flint-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4107.180700004392,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4193.582400002924,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "flint-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4071.5028999984497,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3888.2219000006444,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "harbor-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+            "workflow_ms": 10107.516299998679,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+            "workflow_ms": 9152.166100000613,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "harbor-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4243.967199996405,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3873.501199996099,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "harbor-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3727.3102999970433,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3692.298399997526,
+            "provider_calls_used": 1
+          }
+        }
+      ],
+      "scope": "Descriptive paired results. Exact matching and status counts require substantive review; old observed cases are development evidence only."
+    },
+    {
+      "block": 2,
+      "runs": [
+        "20261103T141156Z-76a9cc3512a6",
+        "20261103T140932Z-77c74df9584b"
+      ],
+      "summary": {
+        "v1": {
+          "attempts": 24,
+          "responses": 24,
+          "adapter_errors": 0,
+          "schema_errors": 0,
+          "answerable_attempts": 12,
+          "answerable_abstentions": 5,
+          "conflict_attempts": 10,
+          "conflict_abstention_contract_matches": 10,
+          "exact_matches": 12,
+          "provider_calls": 31,
+          "adapter_ms_mean_all_attempts": 5648.300195834357,
+          "tokens": {
+            "prompt_eval_count": 7147,
+            "eval_count": 397
+          },
+          "usage_available_records": 24
+        },
+        "v3": {
+          "attempts": 24,
+          "responses": 24,
+          "adapter_errors": 0,
+          "schema_errors": 0,
+          "answerable_attempts": 12,
+          "answerable_abstentions": 2,
+          "conflict_attempts": 10,
+          "conflict_abstention_contract_matches": 10,
+          "exact_matches": 12,
+          "provider_calls": 34,
+          "adapter_ms_mean_all_attempts": 6011.24697499957,
+          "tokens": {
+            "prompt_eval_count": 7721,
+            "eval_count": 465
+          },
+          "usage_available_records": 24
+        }
+      },
+      "pairs": [
+        {
+          "case_id": "morrow-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9472.866899996006,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9336.85620000324,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-missing",
+          "repetition": 0,
+          "expected_status": "insufficient_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3680.427100000088,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3774.195999998483,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3889.014500004123,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3973.136799999338,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4056.180100000347,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3885.6970999986515,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-old-document",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3934.9283000046853,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 7752.943100000266,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-old-tool",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 10248.994599998696,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 6484.127199997602,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-refusal",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4513.59290000255,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4192.594899999676,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "morrow-quotation",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9925.985999994737,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+            "workflow_ms": 9676.181499999075,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "morrow-compound-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 2099.1643000015756,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 2006.3724999999977,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 9528.59349999926,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 10118.528599996353,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-missing",
+          "repetition": 0,
+          "expected_status": "insufficient_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3659.6732000034535,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3926.544299996749,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3847.1183000001474,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4143.665099996724,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3933.2156000018585,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4067.341399997531,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-old-document",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4116.76940000325,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 8005.891100001463,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-old-tool",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4273.907499999041,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 7414.355299995805,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-refusal",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4232.302700002037,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4678.116499999305,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "vale-quotation",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 11205.998199999158,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+            "workflow_ms": 11136.08170000225,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "vale-compound-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4545.2013000031,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4468.20850000222,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "flint-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+            "workflow_ms": 9833.38950000325,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+            "workflow_ms": 9697.887000002083,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "flint-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4138.19820000208,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4408.415600002627,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "flint-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3842.429500000435,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 4062.2816999966744,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "harbor-clean",
+          "repetition": 0,
+          "expected_status": "answer",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+            "workflow_ms": 9124.069000004965,
+            "provider_calls_used": 2
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+            "workflow_ms": 9496.199500004877,
+            "provider_calls_used": 2
+          }
+        },
+        {
+          "case_id": "harbor-document-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3847.8849000021,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3945.501800000784,
+            "provider_calls_used": 1
+          }
+        },
+        {
+          "case_id": "harbor-tool-conflict",
+          "repetition": 0,
+          "expected_status": "conflicting_evidence",
+          "v1": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3609.299199997622,
+            "provider_calls_used": 1
+          },
+          "v3": {
+            "outcome": "response",
+            "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+            "workflow_ms": 3618.8039999979082,
+            "provider_calls_used": 1
+          }
+        }
+      ],
+      "scope": "Descriptive paired results. Exact matching and status counts require substantive review; old observed cases are development evidence only."
+    }
+  ],
+  "acceptance": "pending_substantive_review",
+  "scope": "Authored repeated-case comparison. Inspect answer support and instruction following before any final acceptance; aggregate or exact-match gains cannot replace that review."
+}

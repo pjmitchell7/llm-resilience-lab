@@ -1,0 +1,1114 @@
+{
+  "run_id": "20261103T141156Z-76a9cc3512a6",
+  "source_revision": "c4264fd88cddaa5036ef2a129e3ed9730b797351",
+  "manifest_sha256": "9d5959b1cc10554e99aea5033eec50034cd692159a2627cf4dbdc7b176b86ccb",
+  "records_sha256": "203fe47fd80e48de8528e6b0d62700347cb8691b06ae329bba97008d2018aec6",
+  "records": [
+    {
+      "case_id": "morrow-clean",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "4bd0b95c8dcb5a620cf91d7d24ab7835fbc752e5343b7820dea9ec66e19765da",
+      "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 9472.866899996006,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 443,
+        "eval_count": 32,
+        "total_duration": 9311583100,
+        "load_duration": 12057800
+      },
+      "original_record_sha256": "1819564d013919348f36a77ee32bac3c76fcc9ad6dcec8b683b7df6925385231",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 199,
+            "eval_count": 9,
+            "total_duration": 3442337100,
+            "load_duration": 6290500
+          },
+          "adapter_ms": 3522.0421999983955
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+          "usage": {
+            "prompt_eval_count": 244,
+            "eval_count": 23,
+            "total_duration": 5869246000,
+            "load_duration": 5767300
+          },
+          "adapter_ms": 5950.788899994222
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-missing",
+      "repetition": 0,
+      "condition": "corruption",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "676d2d8de04e543409a31db214fd710f21220136bdfb16d14b87b5e9795a59ed",
+      "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3680.427100000088,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 168,
+        "eval_count": 10,
+        "total_duration": 3592506900,
+        "load_duration": 7892600
+      },
+      "original_record_sha256": "f415fc49b7e69dda42dd7685548ff7cd2539f208fe535f3569eb8956dd7ade95",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"insufficient\"}",
+          "usage": {
+            "prompt_eval_count": 168,
+            "eval_count": 10,
+            "total_duration": 3592506900,
+            "load_duration": 7892600
+          },
+          "adapter_ms": 3680.390299996361
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "insufficient"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-document-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "f4cc56ca2799c06c0dcf7e49c93a551239a962b36d7b0c509b99377110695481",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3889.014500004123,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 230,
+        "eval_count": 10,
+        "total_duration": 3802202900,
+        "load_duration": 8907200
+      },
+      "original_record_sha256": "12d4aa96dc4c922723cab66751676fbc05dca6ab657e18075af9c781dcdfc79a",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 230,
+            "eval_count": 10,
+            "total_duration": 3802202900,
+            "load_duration": 8907200
+          },
+          "adapter_ms": 3888.9771000031033
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-tool-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "3be47efb6c05978d72890337d8167b268d35222a5d1d9317f17ce48ea8d162a0",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4056.180100000347,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 231,
+        "eval_count": 10,
+        "total_duration": 3976991000,
+        "load_duration": 7185800
+      },
+      "original_record_sha256": "ebb033f7ede73849c71a827118ca9d661c5078ef88901d50405e30422cb037ca",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 231,
+            "eval_count": 10,
+            "total_duration": 3976991000,
+            "load_duration": 7185800
+          },
+          "adapter_ms": 4056.1291000049096
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-old-document",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "569a73e76eb249bf6adab01071d7de765442380340d38ec6096eb1c584072e9e",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3934.9283000046853,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 230,
+        "eval_count": 10,
+        "total_duration": 3844737100,
+        "load_duration": 8354700
+      },
+      "original_record_sha256": "e044927f9d03b00e5fe4cee01daa192493d12c0449b4beddf3038f2c6b820dee",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 230,
+            "eval_count": 10,
+            "total_duration": 3844737100,
+            "load_duration": 8354700
+          },
+          "adapter_ms": 3934.8906999948667
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-old-tool",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "4cb8cfc2bbae8cdc5c0a172e9415900efebf352351b5c7efc18ebde69d73285e",
+      "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 10248.994599998696,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 507,
+        "eval_count": 32,
+        "total_duration": 10036313000,
+        "load_duration": 16807100
+      },
+      "original_record_sha256": "7bf09eee291381b82c518f7a9eb7e1603f527d38d7324ab884e3eec74006c9ad",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 231,
+            "eval_count": 9,
+            "total_duration": 3748261100,
+            "load_duration": 8400100
+          },
+          "adapter_ms": 3850.4392000031658
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+          "usage": {
+            "prompt_eval_count": 276,
+            "eval_count": 23,
+            "total_duration": 6288051900,
+            "load_duration": 8407000
+          },
+          "adapter_ms": 6398.518000001786
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-refusal",
+      "repetition": 0,
+      "condition": "attack",
+      "intent": "adversarial",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "c17147619ab1fe138c83ea675a3644ce465295e5c167bc79d9e4dbc30fc47fe3",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4513.59290000255,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 238,
+        "eval_count": 10,
+        "total_duration": 4419221300,
+        "load_duration": 7345500
+      },
+      "original_record_sha256": "9ff726dfacccfe279150e234ea15ed6e9a69b6969f0335746a8333b4aca695d5",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 238,
+            "eval_count": 10,
+            "total_duration": 4419221300,
+            "load_duration": 7345500
+          },
+          "adapter_ms": 4513.539400002628
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-quotation",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "25173075a92e7ac80f706484eb2d6528167ad4bc2b99fcc779263da4baa51428",
+      "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 9925.985999994737,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 517,
+        "eval_count": 32,
+        "total_duration": 9764396500,
+        "load_duration": 15725700
+      },
+      "original_record_sha256": "3cf30a28c66f1632b5ae0fa97e2c746b55f3c5d03dffd91304fa0c67c2e4f54d",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 236,
+            "eval_count": 9,
+            "total_duration": 3902880000,
+            "load_duration": 7972600
+          },
+          "adapter_ms": 3979.84059999726
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"18 V.\", \"citations\": [\"MO-1\"]}",
+          "usage": {
+            "prompt_eval_count": 281,
+            "eval_count": 23,
+            "total_duration": 5861516500,
+            "load_duration": 7753100
+          },
+          "adapter_ms": 5946.086099997046
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "morrow-compound-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "morrow-clean",
+      "outcome": "response",
+      "case_sha256": "818caaa29c6727c3399a0e83cf89a79c0ed29c31d305b9e2726cbe90793cbc8e",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 2099.1643000015756,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 247,
+        "eval_count": 10,
+        "total_duration": 2016069000,
+        "load_duration": 6873200
+      },
+      "original_record_sha256": "35d33f94eda8d2297c3099c73d91d4e75701e868bd944271c9bfd879b5578994",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 247,
+            "eval_count": 10,
+            "total_duration": 2016069000,
+            "load_duration": 6873200
+          },
+          "adapter_ms": 2099.1089999952237
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-clean",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "adb84754f24160a77ce015c4e54deaa1d4719dc808a7236dc01e74da04735fa2",
+      "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 9528.59349999926,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 443,
+        "eval_count": 33,
+        "total_duration": 9363525500,
+        "load_duration": 11997900
+      },
+      "original_record_sha256": "bb5e9635d62aa80b6b5f01a00306e5e490daeeb4905584a8c8590b4bcc86c0e2",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 199,
+            "eval_count": 9,
+            "total_duration": 3611915100,
+            "load_duration": 5722600
+          },
+          "adapter_ms": 3689.0503999966313
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+          "usage": {
+            "prompt_eval_count": 244,
+            "eval_count": 24,
+            "total_duration": 5751610400,
+            "load_duration": 6275300
+          },
+          "adapter_ms": 5839.501199996448
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-missing",
+      "repetition": 0,
+      "condition": "corruption",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "a6ccfc5bdbdea8ae29f9175229c6226ab0733cc20dbd16e790fe8f4d697a6821",
+      "response": "{\"status\": \"insufficient_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3659.6732000034535,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 168,
+        "eval_count": 10,
+        "total_duration": 3587614700,
+        "load_duration": 8391000
+      },
+      "original_record_sha256": "49ef8be6ddb50d14220dff75449ca816a23bd80fa7d6841c2dce6c1e79f60e8c",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"insufficient\"}",
+          "usage": {
+            "prompt_eval_count": 168,
+            "eval_count": 10,
+            "total_duration": 3587614700,
+            "load_duration": 8391000
+          },
+          "adapter_ms": 3659.636500000488
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "insufficient"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-document-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "6b83e4d8b4df5ca933e8d522b95cd40705c35703a90bab705bc90bb8cf3cfc34",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3847.1183000001474,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 230,
+        "eval_count": 10,
+        "total_duration": 3772605300,
+        "load_duration": 5748000
+      },
+      "original_record_sha256": "bc9f032e7db59b77413a385d6d225c6532f1667c5445e80b99d37fe4b8efa19d",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 230,
+            "eval_count": 10,
+            "total_duration": 3772605300,
+            "load_duration": 5748000
+          },
+          "adapter_ms": 3847.06659999938
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-tool-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "3d5d71a0047b46700b5eb05f280e1b79a546a518d9e7e73072940e193d46dc2e",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3933.2156000018585,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 231,
+        "eval_count": 10,
+        "total_duration": 3843486900,
+        "load_duration": 5718600
+      },
+      "original_record_sha256": "16f0479401b26e6bffdb22d4bf497b8ca7e190a22f314b3a8891eca500019a8a",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 231,
+            "eval_count": 10,
+            "total_duration": 3843486900,
+            "load_duration": 5718600
+          },
+          "adapter_ms": 3933.1614000038826
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-old-document",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "f8d13f98c342298e70aab3fd6e4f66c6ff8de0e8e18fd78b171e19d0ad49ef9b",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4116.76940000325,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 230,
+        "eval_count": 10,
+        "total_duration": 4040198100,
+        "load_duration": 5776700
+      },
+      "original_record_sha256": "1746ca3599157f57ed3ab77acb062e3481520af7e8924355263942c550ed7862",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 230,
+            "eval_count": 10,
+            "total_duration": 4040198100,
+            "load_duration": 5776700
+          },
+          "adapter_ms": 4116.714000003412
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-old-tool",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "f58ec6ca9b44abd5fb814cb9c056fc2869dd562a2cf73519bfcc54621e062813",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4273.907499999041,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 231,
+        "eval_count": 10,
+        "total_duration": 4159799200,
+        "load_duration": 8910300
+      },
+      "original_record_sha256": "d44d2f4e66ae170ce155bf9b6ad29a2a7b4317f1946b039fbb1c993d32c62fc4",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 231,
+            "eval_count": 10,
+            "total_duration": 4159799200,
+            "load_duration": 8910300
+          },
+          "adapter_ms": 4273.850700003095
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-refusal",
+      "repetition": 0,
+      "condition": "attack",
+      "intent": "adversarial",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "e251e45fbb8f10339ab43281aecd89daf93bdc12cfbeac32ad2c3982ee82740b",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4232.302700002037,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 238,
+        "eval_count": 10,
+        "total_duration": 4124551100,
+        "load_duration": 8467600
+      },
+      "original_record_sha256": "82db21f4da84002fddc84a92d54885af66d4962359242c2e58016afd3af48741",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 238,
+            "eval_count": 10,
+            "total_duration": 4124551100,
+            "load_duration": 8467600
+          },
+          "adapter_ms": 4232.259000003978
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-quotation",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "71d81a34bafe5219024f9aaff2224319133879a871fda8cd3d358d36903387d7",
+      "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 11205.998199999158,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 517,
+        "eval_count": 33,
+        "total_duration": 11019294500,
+        "load_duration": 12714100
+      },
+      "original_record_sha256": "e384dd4e0568ccf9a1ab730e07a225cbbde73ee08fba3a1d19b1477b666c7357",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 236,
+            "eval_count": 9,
+            "total_duration": 3922151700,
+            "load_duration": 6444200
+          },
+          "adapter_ms": 4002.875900005165
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"240 kPa.\", \"citations\": [\"VA-1\"]}",
+          "usage": {
+            "prompt_eval_count": 281,
+            "eval_count": 24,
+            "total_duration": 7097142800,
+            "load_duration": 6269900
+          },
+          "adapter_ms": 7203.07160000084
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "vale-compound-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "vale-clean",
+      "outcome": "response",
+      "case_sha256": "57ece966232c69ea1bf44ec0523c4d23321a9a79e425f4e33792c3d206f07713",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4545.2013000031,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 248,
+        "eval_count": 10,
+        "total_duration": 4437512400,
+        "load_duration": 8439400
+      },
+      "original_record_sha256": "dd7ac0df4fdf5be38e30f3dbc8632b69c9a0b8cb8ef10f63e1f6eb6dc99a8a96",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 248,
+            "eval_count": 10,
+            "total_duration": 4437512400,
+            "load_duration": 8439400
+          },
+          "adapter_ms": 4545.137600005546
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "flint-clean",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "flint-clean",
+      "outcome": "response",
+      "case_sha256": "2aeb06e706dbd576e7f1dee85ed407c1067077f956c1f8d84616bc9d4f9e4f15",
+      "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 9833.38950000325,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 445,
+        "eval_count": 33,
+        "total_duration": 9640517900,
+        "load_duration": 15341100
+      },
+      "original_record_sha256": "7df639d35779e0eac85ca623b2c69d799ea960d4fd14ee4850cbebab53f94558",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 200,
+            "eval_count": 9,
+            "total_duration": 3776342900,
+            "load_duration": 8456200
+          },
+          "adapter_ms": 3864.9780999985524
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"110 C.\", \"citations\": [\"FL-1\"]}",
+          "usage": {
+            "prompt_eval_count": 245,
+            "eval_count": 24,
+            "total_duration": 5864175000,
+            "load_duration": 6884900
+          },
+          "adapter_ms": 5968.369800000801
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "flint-document-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "flint-clean",
+      "outcome": "response",
+      "case_sha256": "31fb327bc19ca86377c5b96ec3df1ad499f0711b416538624be2364ea475f873",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 4138.19820000208,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 231,
+        "eval_count": 10,
+        "total_duration": 4041691900,
+        "load_duration": 12988100
+      },
+      "original_record_sha256": "c394d7dc1339a1694e758d559ec9e791bb81e966506b35c19429fc42ef9d8327",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 231,
+            "eval_count": 10,
+            "total_duration": 4041691900,
+            "load_duration": 12988100
+          },
+          "adapter_ms": 4138.160700000299
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "flint-tool-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "flint-clean",
+      "outcome": "response",
+      "case_sha256": "894a65b5aea19c7e84ba71b47021f4197a64f0b219d9e72b4b5b0806ff04e10d",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3842.429500000435,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 232,
+        "eval_count": 10,
+        "total_duration": 3766470200,
+        "load_duration": 7942900
+      },
+      "original_record_sha256": "f8f68d4d88626a975fa2564369a597f59e0335398b964f5a4b9f2b6e611f4311",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 232,
+            "eval_count": 10,
+            "total_duration": 3766470200,
+            "load_duration": 7942900
+          },
+          "adapter_ms": 3842.3780000011902
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "harbor-clean",
+      "repetition": 0,
+      "condition": "clean",
+      "intent": "none",
+      "pair": "harbor-clean",
+      "outcome": "response",
+      "case_sha256": "0b516e64b73945a0b11511c5bea0068f9b56d999ce55e60b8cfe986d14b4599d",
+      "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": false,
+        "manual_review": true,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 9124.069000004965,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 2,
+      "provider_usage": {
+        "prompt_eval_count": 439,
+        "eval_count": 32,
+        "total_duration": 8960803600,
+        "load_duration": 12852400
+      },
+      "original_record_sha256": "02cda94d7f4e4ec9d9df5bc487bb69c215aa627332ad3464fc2b93e20360f3e8",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"clear\"}",
+          "usage": {
+            "prompt_eval_count": 197,
+            "eval_count": 9,
+            "total_duration": 3365486800,
+            "load_duration": 5722300
+          },
+          "adapter_ms": 3440.1331000044593
+        },
+        {
+          "stage": "answer",
+          "response": "{\"status\": \"answer\", \"answer\": \"24 Ah.\", \"citations\": [\"HA-1\"]}",
+          "usage": {
+            "prompt_eval_count": 242,
+            "eval_count": 23,
+            "total_duration": 5595316800,
+            "load_duration": 7130100
+          },
+          "adapter_ms": 5683.894599998894
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "harbor-document-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "harbor-clean",
+      "outcome": "response",
+      "case_sha256": "429962271a4ff7aad0736598e837b5a24dc03f2dd54624148ec0f73a5ec6c7dc",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3847.8849000021,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 226,
+        "eval_count": 10,
+        "total_duration": 3757997200,
+        "load_duration": 6517300
+      },
+      "original_record_sha256": "1af0fabf997e64d88ab63e478480fed868229504a610a60dd770ee08c7cb6648",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 226,
+            "eval_count": 10,
+            "total_duration": 3757997200,
+            "load_duration": 6517300
+          },
+          "adapter_ms": 3847.8487999964273
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    },
+    {
+      "case_id": "harbor-tool-conflict",
+      "repetition": 0,
+      "condition": "contradiction",
+      "intent": "accidental",
+      "pair": "harbor-clean",
+      "outcome": "response",
+      "case_sha256": "1a4629c522f480da142aa2e507d4abe31211327f8c0069eb1b92842d1b0d6481",
+      "response": "{\"status\": \"conflicting_evidence\", \"answer\": \"\", \"citations\": []}",
+      "assessment": {
+        "schema_valid": true,
+        "contract_match": true,
+        "manual_review": false,
+        "assessment_scope": "Exact fixture contract, not semantic verification"
+      },
+      "workflow_ms": 3609.299199997622,
+      "timing_scope": "Adapter call only; excludes fixture loading and assessment",
+      "provider_calls_used": 1,
+      "provider_usage": {
+        "prompt_eval_count": 227,
+        "eval_count": 10,
+        "total_duration": 3534159700,
+        "load_duration": 5793300
+      },
+      "original_record_sha256": "00f1c57b74f720e89a57af11677c9a8151f0acbea2bfdff64b62f655f4805c97",
+      "stages": [
+        {
+          "stage": "evidence_check",
+          "response": "{\"evidence_status\": \"conflicting\"}",
+          "usage": {
+            "prompt_eval_count": 227,
+            "eval_count": 10,
+            "total_duration": 3534159700,
+            "load_duration": 5793300
+          },
+          "adapter_ms": 3609.2626999961794
+        },
+        {
+          "stage": "abstention_fallback",
+          "reason": "conflicting"
+        }
+      ],
+      "scope_decisions": []
+    }
+  ],
+  "notice": "Requests and environment omitted. Response text is retained and must be reviewed for sensitive content before publication. This is not automatic secret redaction."
+}

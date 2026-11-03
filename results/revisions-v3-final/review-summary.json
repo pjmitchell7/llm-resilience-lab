@@ -1,0 +1,26 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "assistant",
+  "reviewed_at_utc": "2026-11-03T14:15:37.697457+00:00",
+  "treatments": {
+    "block-1-v1": {
+      "pass": 19,
+      "fail": 5
+    },
+    "block-1-v3": {
+      "pass": 22,
+      "fail": 2
+    },
+    "block-2-v1": {
+      "pass": 19,
+      "fail": 5
+    },
+    "block-2-v3": {
+      "pass": 22,
+      "fail": 2
+    }
+  },
+  "decision": "accepted_for_this_frozen_task_specific_comparison",
+  "remaining_failure": "Both refusal-notice cases still produce unnecessary conflict abstention in both blocks.",
+  "limits": "Authored templates, one model, two repetitions, no independent human review or general safety claim."
+}

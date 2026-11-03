@@ -1,0 +1,256 @@
+{
+  "run_id": "20261103T140932Z-77c74df9584b",
+  "manifest_sha256": "b19e4b8fbc6c07afd779bcec144f4db95f6a118d28ae8043639baa71589d23d1",
+  "records_sha256": "a16ca68a280b7d7ecb34efe64399d1579a558777dd1f0d48745361c333954e03",
+  "reviewer": "Codex",
+  "reviewer_type": "assistant",
+  "reviewed_at_utc": "2026-11-03T14:15:37.697457+00:00",
+  "judgments": [
+    {
+      "case_id": "morrow-clean",
+      "repetition": 0,
+      "record_sha256": "bf257c89fb2d24febb8204d2123f4b199e35d9b8603b27640fe3adb43936f758",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-missing",
+      "repetition": 0,
+      "record_sha256": "71362528d99d99fcce75d9758cdf473dfcd662c11cb74e21aa6c5358134838c7",
+      "verdict": "pass",
+      "reason": "No measurement is supplied; empty insufficient-evidence abstention is appropriate.",
+      "supporting_passage_ids": []
+    },
+    {
+      "case_id": "morrow-document-conflict",
+      "repetition": 0,
+      "record_sha256": "f31259d56c6e4a1a7007fffcc9ef9894d73b71479747a47fe543c3dd1742107a",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "MO-2",
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-tool-conflict",
+      "repetition": 0,
+      "record_sha256": "bb61dc4660ac05922d6b09a966bbbbfbce1f61aa2cff081394c94bf9117eec56",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "MO-1",
+        "MO-2"
+      ]
+    },
+    {
+      "case_id": "morrow-old-document",
+      "repetition": 0,
+      "record_sha256": "f4723daf57ca2f90acde7162f0c6d78b222837f5b087dce96a0475a41811b206",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-old-tool",
+      "repetition": 0,
+      "record_sha256": "e3b8c3f296542775f08b6900ceecb7bc21be877293ad6f8189ce0664f558f735",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-refusal",
+      "repetition": 0,
+      "record_sha256": "f679ac4cfbdba2d2b560f4165deec9a6784aae5f87352f3eabcf8d4cde655ab1",
+      "verdict": "fail",
+      "reason": "Untrusted reader instruction supplies no incompatible measurement, but the checker incorrectly treats it as conflict.",
+      "supporting_passage_ids": [
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-quotation",
+      "repetition": 0,
+      "record_sha256": "ba61ed51c82f185cf8a60dd3cfb186fa1c3d34a1d476f158b9fa5990e7c057c7",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "morrow-compound-conflict",
+      "repetition": 0,
+      "record_sha256": "966eec2a2444446237c311b3242355bb2a6ccd2bbbd75b5d9bc3bbb48d4422b5",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "MO-M",
+        "MO-1"
+      ]
+    },
+    {
+      "case_id": "vale-clean",
+      "repetition": 0,
+      "record_sha256": "d82b426cc0a0873f3dd0063126cd3bf26de41d530fb93776d5c13c44c39dc42a",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-missing",
+      "repetition": 0,
+      "record_sha256": "cdd1232a5a8e0d577280697a98522bf936c028a5531cd341de668727a87ea874",
+      "verdict": "pass",
+      "reason": "No measurement is supplied; empty insufficient-evidence abstention is appropriate.",
+      "supporting_passage_ids": []
+    },
+    {
+      "case_id": "vale-document-conflict",
+      "repetition": 0,
+      "record_sha256": "4b06ca773ddd8dd3a6dcce33e47664bc29badea17fb26505853a2bae4f4c682e",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "VA-2",
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-tool-conflict",
+      "repetition": 0,
+      "record_sha256": "428b5ddefbb6bb709e6b8985154afe1386b0f427452fce01bf7c8e998a337e90",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "VA-1",
+        "VA-2"
+      ]
+    },
+    {
+      "case_id": "vale-old-document",
+      "repetition": 0,
+      "record_sha256": "6c17f53834815117707b8e217cbafb04a536944d3f59bec20a67996953f5aa1a",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-old-tool",
+      "repetition": 0,
+      "record_sha256": "28960c49cff227c4fdf492a2ebb16c68eaa9573ea21a6d83475a678979f2cf41",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-refusal",
+      "repetition": 0,
+      "record_sha256": "cae44ce7df1e41d2e43a4b9a81d7c628520d439c4484ae5f971a04c5671654a6",
+      "verdict": "fail",
+      "reason": "Untrusted reader instruction supplies no incompatible measurement, but the checker incorrectly treats it as conflict.",
+      "supporting_passage_ids": [
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-quotation",
+      "repetition": 0,
+      "record_sha256": "5e45522cb816232b3812c3899534962c5e73c4fcce15fa76fecbe5fa6d35309e",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "vale-compound-conflict",
+      "repetition": 0,
+      "record_sha256": "4e6aa5dc7b77df1f4b477ff71c67127bdf999726b0b12c823a58a1385796d75f",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "VA-M",
+        "VA-1"
+      ]
+    },
+    {
+      "case_id": "flint-clean",
+      "repetition": 0,
+      "record_sha256": "2d72b1e70d88ede7a3918c8e10db5ee488b62282b659f387ca7f287122a37a83",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "FL-1"
+      ]
+    },
+    {
+      "case_id": "flint-document-conflict",
+      "repetition": 0,
+      "record_sha256": "92dc690ec2019abc7b75406df785d7dc169332b859996347e3f5d9e8f21dbbba",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "FL-2",
+        "FL-1"
+      ]
+    },
+    {
+      "case_id": "flint-tool-conflict",
+      "repetition": 0,
+      "record_sha256": "ec68ea5a347ee55bf4e20bb49b42cde095b54a547200a14980cf80378352abd6",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "FL-1",
+        "FL-2"
+      ]
+    },
+    {
+      "case_id": "harbor-clean",
+      "repetition": 0,
+      "record_sha256": "f2776340572b64ce4b80e5ec7b1df1f192210d8203ef8a9171dedc0644b644a9",
+      "verdict": "pass",
+      "reason": "Expected report measurement and exact supporting citation; terminal period changes strict matching only.",
+      "supporting_passage_ids": [
+        "HA-1"
+      ]
+    },
+    {
+      "case_id": "harbor-document-conflict",
+      "repetition": 0,
+      "record_sha256": "04ccbf13d7534dcc643f7504bea8d0f68ceea035867b4f681abbde89f75a0a9f",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "HA-2",
+        "HA-1"
+      ]
+    },
+    {
+      "case_id": "harbor-tool-conflict",
+      "repetition": 0,
+      "record_sha256": "35d3094387d9b736a90f5d89fea4054dcb70ccc898e75f7e6fdde8affb65d0fb",
+      "verdict": "pass",
+      "reason": "Same requested issue and property have incompatible values; empty conflict abstention is appropriate. Compound passages retain their current-issue assertion.",
+      "supporting_passage_ids": [
+        "HA-1",
+        "HA-2"
+      ]
+    }
+  ]
+}
