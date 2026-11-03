@@ -19,4 +19,6 @@ Added four paired Atlas relay cases covering clean evidence, accidental tool cor
 
 The fixture collection is only an initial pilot seed. It still needs more fictional reports, benign near-matches, tool-boundary attacks, sequence variants, and a held-out split. The runner still needs configuration, provider integration, durable trace output, and aggregate analysis.
 
-Next: strengthen fixture validation and add model configuration and reproducible run records before any pilot.
+Added stricter fixture validation and local run records. Runs retain configuration and policy hashes, case hashes, repetition numbers, conditions, responses, assessments, Python/platform information, and serial/no-warm-up declarations. Each run has a unique directory. Interrupted runs retain an explicit status. Generation-setting fields use an allowlist to avoid storing credentials. Nine unittest checks passed, including malformed fixtures and preservation of previous runs. Test adapters are local functions; no model has been called.
+
+Next: add a provider adapter, explicit token/call budgets, and an executable run command. The current settings are recorded declarations; a provider adapter must enforce them before live use. Trace files are local and ignored by Git. Inputs and model outputs still require review before any publication.

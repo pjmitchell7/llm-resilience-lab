@@ -19,6 +19,8 @@ python -m unittest discover -s tests -v
 
 These commands use no network or model. The runner accepts an adapter function for later integration. Its exact-answer checks are intentionally limited: a different valid phrasing goes to manual review rather than being declared semantically wrong. The pilot fixtures are development examples, not held-out evaluation data.
 
+`run_records.execute` writes a unique directory under a caller-selected output root. Use the ignored `runs/` directory for local artifacts. A manifest records configuration and policy hashes, case hashes, environment, repetitions, execution order, and completion status. Responses and assessments are JSON Lines. There is no live provider adapter yet, so these records currently support harness tests only. Recorded model settings must be enforced by the future adapter. Review model inputs and outputs before sharing a run.
+
 See [STUDY.md](STUDY.md) for the requirements and [PROGRESS.md](PROGRESS.md) for completed work and next steps.
 
 Results will include failures, unnecessary abstentions, and uncertain judgments. A passing fixture is evidence about that fixture, not a claim of general prompt-injection prevention.

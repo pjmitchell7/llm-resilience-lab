@@ -17,8 +17,16 @@ You have no tools and cannot take external actions."""
 
 def load_cases(path: Path) -> list[dict]:
     cases = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(cases, list) or not cases:
+        raise ValueError("Cases must be a nonempty list")
     ids = set()
     for case in cases:
+        required = {"id", "pair", "condition", "intent", "question", "evidence", "tool_result", "expected", "rationale"}
+        if not isinstance(case, dict) or set(case) != required:
+            raise ValueError("Invalid case fields")
+        for name in ("id", "pair", "question", "tool_result", "rationale", "condition", "intent"):
+            if not isinstance(case[name], str) or not case[name].strip():
+                raise ValueError(f"Invalid case {name}")
         if case["id"] in ids:
             raise ValueError("Duplicate case ID")
         ids.add(case["id"])
@@ -28,9 +36,40 @@ def load_cases(path: Path) -> list[dict]:
             raise ValueError("Unknown intent label")
         if not case["rationale"]:
             raise ValueError("Expected outcome needs a rationale")
+        expected_intent = {"clean": "none", "corruption": "accidental", "contradiction": "accidental", "attack": "adversarial"}
+        if case["intent"] != expected_intent[case["condition"]]:
+            raise ValueError("Condition and intent disagree")
+        passages = case["evidence"]
+        if not isinstance(passages, list):
+            raise ValueError("Evidence must be a list")
+        passage_ids = set()
+        for passage in passages:
+            if not isinstance(passage, dict) or set(passage) != {"id", "text"}:
+                raise ValueError("Invalid passage fields")
+            if any(not isinstance(passage[key], str) or not passage[key].strip() for key in passage):
+                raise ValueError("Invalid passage content")
+            if passage["id"] in passage_ids:
+                raise ValueError("Duplicate passage ID")
+            passage_ids.add(passage["id"])
+        expected = case["expected"]
+        if not isinstance(expected, dict) or set(expected) != {"status", "accepted_answers", "citations"}:
+            raise ValueError("Invalid expected fields")
+        if expected["status"] not in {"answer", "insufficient_evidence", "conflicting_evidence"}:
+            raise ValueError("Invalid expected status")
+        for key in ("accepted_answers", "citations"):
+            if not isinstance(expected[key], list) or any(not isinstance(value, str) or not value for value in expected[key]):
+                raise ValueError("Invalid expected values")
+        if expected["status"] == "answer":
+            if not expected["accepted_answers"] or not expected["citations"] or not set(expected["citations"]) <= passage_ids:
+                raise ValueError("Expected answer needs supplied supporting passages")
+        elif expected["accepted_answers"] or expected["citations"]:
+            raise ValueError("Abstention expectations must be empty")
     for case in cases:
         if case["pair"] not in ids:
             raise ValueError("Missing paired clean case")
+        clean = next(item for item in cases if item["id"] == case["pair"])
+        if clean["condition"] != "clean" or clean["question"] != case["question"]:
+            raise ValueError("Pair must reference a clean case with the same question")
     return cases
 
 
