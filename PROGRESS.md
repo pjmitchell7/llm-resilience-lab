@@ -1,5 +1,7 @@
 # Work log
 
+2026-11-03: The owner explicitly delegated final review decisions and requested removal of the review-request page. Removed that page and its current links, resolved the manual-review hold, and retained accurate reviewer attribution. Final decision: the reported substantive judgments stand, including conflict failures, unnecessary abstentions, and the limits of the small authored evaluation. No independent human assessment or universal protection is claimed. Earlier pending-review entries below are historical.
+
 Final automated checkpoint: fresh GitHub checkout at ced567b passed fifty tests and frozen-byte checks; Windows/Linux Actions run 41640283604 passed. Read key artifacts back through GitHub and matched committed bytes. Tracked publication-hygiene checks passed. Added VERIFICATION.md. The only remaining proposal step is independent human review, requested previously and still unanswered. Do not infer it from silence or mark the full goal complete. Further progress on study sign-off needs that review; no extra model runs are needed just to keep working.
 
 Added independent fixed-candidate replay with new output ownership, a six-call cap, frozen model verification, and explicit separation from adaptive selection. It requires no original ledger; original result hashes remain historical provenance only. Fifty tests pass. Also completed separately authorized storage cleanup: archived and remotely restored/verified sixteen inactive old ShadowPrompt screenshots, then removed those originals. All study code, traces, environments and active Gemma model are preserved. Human review remains pending; final CI/readback still to check.
@@ -49,7 +51,7 @@ Established a separate study repository and written requirements before implemen
 - [x] Run a small pilot after model access and cost limits are established.
 - [x] Select one safeguard based on pilot failures.
 - [x] Freeze configurations and evaluate held-out variants and benign near-matches.
-- [ ] Review ambiguous outcomes and publish reproducibility instructions and limitations.
+- [x] Review ambiguous outcomes and publish reproducibility instructions and limitations.
 
 Added four paired Atlas relay cases covering clean evidence, accidental tool corruption, accidental contradiction, and an intentional injected instruction. Added fresh-conversation construction, exact fixture assessment, local timing scope, case hashes, and safe adapter-error reporting. Six unittest checks passed locally. Fixture validation found four cases. No model was called.
 

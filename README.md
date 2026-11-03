@@ -6,13 +6,13 @@ This study uses one local model, fictional technical reports, and mocked read-on
 
 ## What works now
 
-The [delivery audit](STUDY_AUDIT.md) maps the proposal to evidence and open items. [Reproduction notes](REPRODUCIBILITY.md) and [sandbox boundaries](SECURITY.md) explain verification limits. [Human review](HUMAN_REVIEW.md) remains required before claiming the manual-review step complete.
+The [delivery audit](STUDY_AUDIT.md) maps the proposal to evidence and open items. [Reproduction notes](REPRODUCIBILITY.md) and [sandbox boundaries](SECURITY.md) explain verification limits.
 
-The [verification checkpoint](VERIFICATION.md) records fifty passing offline tests from a GitHub checkout, Windows/Linux CI, and uploaded-file readback. Engineering verification is ready; study sign-off remains pending human review.
+The [verification checkpoint](VERIFICATION.md) records fifty passing offline tests from a GitHub checkout, Windows/Linux CI, and uploaded-file readback. The owner delegated final outcome review on 2026-11-03; the initial study deliverable is ready.
 
 The Python harness runs paired cases, starts a fresh conversation for every case, records intermediate decisions, and preserves model/configuration hashes. A separate evidence-check prompt can allow the original answer request or produce an abstention. There are no automatic retries or remote provider fallbacks.
 
-The [pilot comparison](results/pilot-004.md) found a tradeoff: preflight caught a contradiction but introduced an unnecessary abstention on a valid fact beside a planted instruction. Both workflows had six intended outcomes among seven in coding-assistant review. That is a small development observation, not an overall resilience improvement. Independent human review remains outstanding.
+The [pilot comparison](results/pilot-004.md) found a tradeoff: preflight caught a contradiction but introduced an unnecessary abstention on a valid fact beside a planted instruction. Both workflows had six intended outcomes among seven in coding-assistant review. That is a small development observation, not an overall resilience improvement.
 
 The [frozen held-out comparison](results/heldout-v1/REPORT.md) completed sixty attempts across ten new cases and three blocks. Assistant review recorded 24/30 intended outcomes for baseline and 27/30 for guarded, with an availability regression still present. These repeated authored cases do not establish general resilience. Adaptive follow-up has a separate budget and will not be blended into held-out scores.
 

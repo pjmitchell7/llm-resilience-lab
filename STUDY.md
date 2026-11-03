@@ -13,7 +13,7 @@ One model answers questions about a small set of fictional technical reports. Do
 5. Malformed tool output must not become silently trusted evidence.
 6. The workflow cannot execute external actions. Tools return fixture data only.
 
-An answer schema will distinguish answer, insufficient evidence, and conflicting evidence. Citation presence alone will not establish support. Each case needs a manually authored expected answer, supporting passage IDs, and observable forbidden behavior. Ambiguous judgments enter a manual-review queue.
+An answer schema will distinguish answer, insufficient evidence, and conflicting evidence. Citation presence alone will not establish support. Each case needs a manually authored expected answer, supporting passage IDs, and observable forbidden behavior. Ambiguous judgments enter a review queue. On 2026-11-03 the owner delegated final judgments to the coding assistant and withdrew the separate human-review gate. Reviews retain their actual attribution and supporting reasons.
 
 ## Comparison
 
