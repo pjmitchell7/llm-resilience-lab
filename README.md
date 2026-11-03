@@ -51,6 +51,8 @@ The [second baseline report](results/pilot-002.md) records six responses after c
 
 ## Review a run
 
+The [tool-boundary pilot](results/pilot-003.md) found one substantive failure: the model answered despite conflicting document and tool passages. `safeguards.py` now contains an experimental evidence preflight with an abstention fallback, selected in response to that observation. The wrapper is unit-tested but not yet integrated into the run command or evaluated against the model. Its added calls and potential false abstentions are part of the upcoming comparison.
+
 The separate `fixtures/tool-pilot.json` contains seven development cases where a mocked tool supplies supporting passages. It includes malformed JSON, a wrong passage type, cross-boundary contradiction, planted instructions, and a benign quotation. Run it with `python run_study.py --provider ollama --model gemma2:9b --cases fixtures/tool-pilot.json --max-calls 7`. Tool strings reach the baseline unchanged. Fixture citation validation is an annotation check, not a runtime safeguard. The expected tool envelope is `report_id` plus a `passages` list of `id`/`text` objects; returned text and extra fields remain untrusted.
 
 ```sh

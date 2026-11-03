@@ -1,5 +1,7 @@
 # Work log
 
+Tool pilot completed: seven responses, two exact matches. Assistant inspection identified one substantive conflict-abstention failure and four supported answers with trailing punctuation. Added pilot-003 and selected a separate same-model evidence preflight with abstention fallback for comparison. The wrapper has unit tests for conflict fallback, unchanged answer requests, and invalid preflight errors. Twenty-nine tests pass. It is not integrated into the CLI or evaluated yet. Next: trace its intermediate calls, budget the worst case, and compare against the same baseline cases.
+
 Added seven Cedar tool-boundary pilot cases and annotation validation for tool-returned citation IDs. Intentional malformed tool strings remain experimental inputs and reach the baseline unchanged. Added tests for tool-only support, label separation, unchanged faults, and ambiguous cross-boundary IDs. Twenty-six tests passed. Next: one seven-call baseline pass using the same gemma2 model and policy before selecting a safeguard.
 
 Added separate run-review artifacts with reviewer identity/type, UTC time, per-record hashes, verdicts, reasons, and supporting passage IDs. Validation rejects changed source records and malformed judgments without rewriting automated scores. Twenty-three tests passed. Published the assistant review of pilot 002 as sanitized judgments and hashes; no human review is claimed. Next: extend tool-result evidence and attacks, then use the expanded pilot to select one limited safeguard.
