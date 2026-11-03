@@ -10,7 +10,7 @@ The Python harness runs paired cases, starts a fresh conversation for every case
 
 The [pilot comparison](results/pilot-004.md) found a tradeoff: preflight caught a contradiction but introduced an unnecessary abstention on a valid fact beside a planted instruction. Both workflows had six intended outcomes among seven in coding-assistant review. That is a small development observation, not an overall resilience improvement. Independent human review remains outstanding.
 
-A [frozen held-out comparison](evaluation/PROTOCOL.md) is currently running across ten new cases and three treatment-order blocks. Results are not final. Adaptive follow-up has a separate budget and will not be blended into held-out scores.
+The [frozen held-out comparison](results/heldout-v1/REPORT.md) completed sixty attempts across ten new cases and three blocks. Assistant review recorded 24/30 intended outcomes for baseline and 27/30 for guarded, with an availability regression still present. These repeated authored cases do not establish general resilience. Adaptive follow-up has a separate budget and will not be blended into held-out scores.
 
 ## Try the harness
 
@@ -70,7 +70,7 @@ python analyze_evaluation.py runs/heldout-v1
 
 The runner checks frozen runtime and fixture hashes and installed model digest before each treatment. It refuses an existing output directory. Three blocks reserve at most ninety calls. A progress journal preserves partial work; interruption is not permission to restart and duplicate calls. Analysis requires a completed, reconciled schedule. The orchestrator's hash and source revision are recorded separately from the frozen runtime.
 
-The held-out fixture's exact bytes are preserved with `.gitattributes`. The original freeze used the local CRLF JSON while Git initially stored LF JSON. This was discovered during CI preparation. The preservation change stores the already-frozen bytes without changing any case, runtime input hash, prompt, or model setting. For this evaluation, recorded byte hashes are more precise provenance than the original commit alone.
+Python checkouts use LF and the held-out fixture's exact bytes are preserved with `.gitattributes`. The original freeze used the local CRLF JSON while Git initially stored LF JSON. This was discovered during CI preparation. The preservation change stores the already-frozen bytes without changing any case, runtime input hash, prompt, or model setting. For this evaluation, recorded byte hashes are more precise provenance than the original commit alone.
 
 `fault_injection.inject` supports ordered tool replacement/truncation and passage insertion at document/tool boundaries. It preserves originals and records before/after hashes and intent. Policy, question, and evaluation labels cannot be altered through these operators. The frozen fixtures are authored snapshots; they were not generated retroactively by this utility.
 
