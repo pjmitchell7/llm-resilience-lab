@@ -23,3 +23,8 @@ class AdaptiveBudgetTests(unittest.TestCase):
         ledger = {"reserved_calls": 12, "candidates": [{"status": "finished", "records_sha256": "r"}] * 6}
         with self.assertRaises(ValueError):
             reserve(ledger, {**self.spec, "previous_records_sha256": "r"})
+
+    def test_closed_sequence_cannot_spend_remaining_reservation(self):
+        ledger = {"closed": True, "reserved_calls": 6, "candidates": []}
+        with self.assertRaises(ValueError):
+            reserve(ledger, self.spec)

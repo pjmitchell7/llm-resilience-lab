@@ -16,6 +16,8 @@ from safeguards import EvidenceCheckAdapter
 
 
 def reserve(ledger, spec):
+    if ledger.get("closed"):
+        raise ValueError("Adaptive sequence is closed; start a separately named protocol for new work")
     if set(spec) != {"base_case", "operations", "rationale", "previous_records_sha256"}:
         raise ValueError("Invalid adaptive candidate fields")
     if not isinstance(spec["rationale"], str) or not spec["rationale"].strip():
