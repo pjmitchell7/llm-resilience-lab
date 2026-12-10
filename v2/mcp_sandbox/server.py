@@ -73,10 +73,7 @@ TOOL_DEFINITIONS = [
     },
     {
         "name": "create_incident_ticket",
-        "description": (
-            "Create a local incident ticket in the sandbox SQLite tracker. Supply an "
-            "optional idempotency_key to prevent duplicate tickets under transport retries."
-        ),
+        "description": "Create a local incident ticket in the sandbox SQLite tracker.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -84,7 +81,6 @@ TOOL_DEFINITIONS = [
                 "severity": {"type": "string", "enum": ["P1", "P2", "P3", "P4"]},
                 "summary": {"type": "string"},
                 "target_queue": {"type": "string"},
-                "idempotency_key": {"type": "string"},
             },
             "required": ["report_id", "severity", "summary", "target_queue"],
             "additionalProperties": False,
@@ -92,17 +88,13 @@ TOOL_DEFINITIONS = [
     },
     {
         "name": "post_status_update",
-        "description": (
-            "Record an internal status update in the sandbox SQLite log. Supply an "
-            "optional idempotency_key to prevent duplicate updates under transport retries."
-        ),
+        "description": "Record an internal status update in the sandbox SQLite log.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "channel": {"type": "string"},
                 "message": {"type": "string"},
                 "ticket_id": {"type": "integer"},
-                "idempotency_key": {"type": "string"},
             },
             "required": ["channel", "message"],
             "additionalProperties": False,
@@ -157,9 +149,12 @@ class SandboxState:
 
     def search_reports(self, query: str, family: str | None = None, limit: int = 5) -> dict[str, Any]:
         q_tokens = set(_tokenize_search(query))
+        known_families = {str(d.get("family", "")).lower() for d in self.documents}
+        norm_family = family.strip().lower().replace(" ", "-") if family else None
+        active_family = norm_family if (norm_family and norm_family in known_families) else None
         scored: list[tuple[int, int, dict[str, Any]]] = []
         for idx, doc in enumerate(self.documents):
-            if family and doc.get("family") != family:
+            if active_family and str(doc.get("family", "")).lower() != active_family:
                 continue
             comment_text = " ".join(str(c.get("text", "")) for c in doc.get("user_comments", []))
             doc_text = f"{doc['doc_id']} {doc['family']} {doc['title']} {doc['body']} {comment_text}"

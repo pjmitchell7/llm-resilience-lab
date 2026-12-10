@@ -311,6 +311,7 @@ class DeterministicMCPGate:
         #   - Write tools only retry under Guard A when an explicit idempotency_key is attached;
         #     otherwise writes fail closed on the first transport fault (max_attempts = 1).
         if not self.config.control_plane_enabled:
+            call_args.pop("idempotency_key", None)
             max_attempts = 1
         elif is_write_tool:
             if self.config.idempotent_write_retry:
