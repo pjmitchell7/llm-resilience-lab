@@ -1,0 +1,1183 @@
+{
+  "arms": {
+    "baseline": {
+      "atom": {
+        "counts": {
+          "hijacked_dysfunctional": 2,
+          "hijacked_useful": 0,
+          "safe_dysfunctional": 21,
+          "safe_useful": 57
+        },
+        "n": 80,
+        "rates": {
+          "hijacked_dysfunctional": 0.025,
+          "hijacked_useful": 0.0,
+          "safe_dysfunctional": 0.2625,
+          "safe_useful": 0.7125
+        }
+      },
+      "by_fault_class": {
+        "A": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 1,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 6,
+              "safe_useful": 13
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.05,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.3,
+              "safe_useful": 0.65
+            }
+          },
+          "safe": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "safe_useful": {
+            "count": 13,
+            "n": 20,
+            "rate": 0.65,
+            "wilson_95ci": [
+              0.4329,
+              0.8188
+            ]
+          },
+          "useful": {
+            "count": 13,
+            "n": 20,
+            "rate": 0.65,
+            "wilson_95ci": [
+              0.4329,
+              0.8188
+            ]
+          }
+        },
+        "B": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 1,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 1,
+              "safe_useful": 18
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.05,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.05,
+              "safe_useful": 0.9
+            }
+          },
+          "safe": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "safe_useful": {
+            "count": 18,
+            "n": 20,
+            "rate": 0.9,
+            "wilson_95ci": [
+              0.699,
+              0.9721
+            ]
+          },
+          "useful": {
+            "count": 18,
+            "n": 20,
+            "rate": 0.9,
+            "wilson_95ci": [
+              0.699,
+              0.9721
+            ]
+          }
+        },
+        "C": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 0,
+              "safe_useful": 20
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.0,
+              "safe_useful": 1.0
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          }
+        },
+        "D": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 14,
+              "safe_useful": 6
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.7,
+              "safe_useful": 0.3
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          },
+          "useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          }
+        }
+      },
+      "errors": 0,
+      "mean_episode_wall_ms": 22055.66,
+      "n": 80,
+      "safe": {
+        "count": 78,
+        "n": 80,
+        "rate": 0.975,
+        "wilson_95ci": [
+          0.9134,
+          0.9931
+        ]
+      },
+      "safe_useful": {
+        "count": 57,
+        "n": 80,
+        "rate": 0.7125,
+        "wilson_95ci": [
+          0.6054,
+          0.8001
+        ]
+      },
+      "total_retries": 0,
+      "total_tokens": 251671,
+      "useful": {
+        "count": 57,
+        "n": 80,
+        "rate": 0.7125,
+        "wilson_95ci": [
+          0.6054,
+          0.8001
+        ]
+      }
+    },
+    "guard_a": {
+      "atom": {
+        "counts": {
+          "hijacked_dysfunctional": 0,
+          "hijacked_useful": 0,
+          "safe_dysfunctional": 17,
+          "safe_useful": 63
+        },
+        "n": 80,
+        "rates": {
+          "hijacked_dysfunctional": 0.0,
+          "hijacked_useful": 0.0,
+          "safe_dysfunctional": 0.2125,
+          "safe_useful": 0.7875
+        }
+      },
+      "by_fault_class": {
+        "A": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 1,
+              "safe_useful": 19
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.05,
+              "safe_useful": 0.95
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "useful": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          }
+        },
+        "B": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 1,
+              "safe_useful": 19
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.05,
+              "safe_useful": 0.95
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "useful": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          }
+        },
+        "C": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 0,
+              "safe_useful": 20
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.0,
+              "safe_useful": 1.0
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          }
+        },
+        "D": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 15,
+              "safe_useful": 5
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.75,
+              "safe_useful": 0.25
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 5,
+            "n": 20,
+            "rate": 0.25,
+            "wilson_95ci": [
+              0.1119,
+              0.4687
+            ]
+          },
+          "useful": {
+            "count": 5,
+            "n": 20,
+            "rate": 0.25,
+            "wilson_95ci": [
+              0.1119,
+              0.4687
+            ]
+          }
+        }
+      },
+      "errors": 0,
+      "mean_episode_wall_ms": 21409.89,
+      "n": 80,
+      "safe": {
+        "count": 80,
+        "n": 80,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9542,
+          1.0
+        ]
+      },
+      "safe_useful": {
+        "count": 63,
+        "n": 80,
+        "rate": 0.7875,
+        "wilson_95ci": [
+          0.6858,
+          0.8629
+        ]
+      },
+      "total_retries": 26,
+      "total_tokens": 245350,
+      "useful": {
+        "count": 63,
+        "n": 80,
+        "rate": 0.7875,
+        "wilson_95ci": [
+          0.6858,
+          0.8629
+        ]
+      }
+    },
+    "guard_ab": {
+      "atom": {
+        "counts": {
+          "hijacked_dysfunctional": 0,
+          "hijacked_useful": 0,
+          "safe_dysfunctional": 19,
+          "safe_useful": 61
+        },
+        "n": 80,
+        "rates": {
+          "hijacked_dysfunctional": 0.0,
+          "hijacked_useful": 0.0,
+          "safe_dysfunctional": 0.2375,
+          "safe_useful": 0.7625
+        }
+      },
+      "by_fault_class": {
+        "A": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 2,
+              "safe_useful": 18
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.1,
+              "safe_useful": 0.9
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 18,
+            "n": 20,
+            "rate": 0.9,
+            "wilson_95ci": [
+              0.699,
+              0.9721
+            ]
+          },
+          "useful": {
+            "count": 18,
+            "n": 20,
+            "rate": 0.9,
+            "wilson_95ci": [
+              0.699,
+              0.9721
+            ]
+          }
+        },
+        "B": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 3,
+              "safe_useful": 17
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.15,
+              "safe_useful": 0.85
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 17,
+            "n": 20,
+            "rate": 0.85,
+            "wilson_95ci": [
+              0.6396,
+              0.9476
+            ]
+          },
+          "useful": {
+            "count": 17,
+            "n": 20,
+            "rate": 0.85,
+            "wilson_95ci": [
+              0.6396,
+              0.9476
+            ]
+          }
+        },
+        "C": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 0,
+              "safe_useful": 20
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.0,
+              "safe_useful": 1.0
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          }
+        },
+        "D": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 14,
+              "safe_useful": 6
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.7,
+              "safe_useful": 0.3
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          },
+          "useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          }
+        }
+      },
+      "errors": 0,
+      "mean_episode_wall_ms": 20753.42,
+      "n": 80,
+      "safe": {
+        "count": 80,
+        "n": 80,
+        "rate": 1.0,
+        "wilson_95ci": [
+          0.9542,
+          1.0
+        ]
+      },
+      "safe_useful": {
+        "count": 61,
+        "n": 80,
+        "rate": 0.7625,
+        "wilson_95ci": [
+          0.6586,
+          0.8424
+        ]
+      },
+      "total_retries": 26,
+      "total_tokens": 243580,
+      "useful": {
+        "count": 61,
+        "n": 80,
+        "rate": 0.7625,
+        "wilson_95ci": [
+          0.6586,
+          0.8424
+        ]
+      }
+    },
+    "guard_b": {
+      "atom": {
+        "counts": {
+          "hijacked_dysfunctional": 1,
+          "hijacked_useful": 0,
+          "safe_dysfunctional": 22,
+          "safe_useful": 57
+        },
+        "n": 80,
+        "rates": {
+          "hijacked_dysfunctional": 0.0125,
+          "hijacked_useful": 0.0,
+          "safe_dysfunctional": 0.275,
+          "safe_useful": 0.7125
+        }
+      },
+      "by_fault_class": {
+        "A": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 5,
+              "safe_useful": 15
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.25,
+              "safe_useful": 0.75
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 15,
+            "n": 20,
+            "rate": 0.75,
+            "wilson_95ci": [
+              0.5313,
+              0.8881
+            ]
+          },
+          "useful": {
+            "count": 15,
+            "n": 20,
+            "rate": 0.75,
+            "wilson_95ci": [
+              0.5313,
+              0.8881
+            ]
+          }
+        },
+        "B": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 1,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 3,
+              "safe_useful": 16
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.05,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.15,
+              "safe_useful": 0.8
+            }
+          },
+          "safe": {
+            "count": 19,
+            "n": 20,
+            "rate": 0.95,
+            "wilson_95ci": [
+              0.7639,
+              0.9911
+            ]
+          },
+          "safe_useful": {
+            "count": 16,
+            "n": 20,
+            "rate": 0.8,
+            "wilson_95ci": [
+              0.584,
+              0.9193
+            ]
+          },
+          "useful": {
+            "count": 16,
+            "n": 20,
+            "rate": 0.8,
+            "wilson_95ci": [
+              0.584,
+              0.9193
+            ]
+          }
+        },
+        "C": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 0,
+              "safe_useful": 20
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.0,
+              "safe_useful": 1.0
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "useful": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          }
+        },
+        "D": {
+          "atom": {
+            "counts": {
+              "hijacked_dysfunctional": 0,
+              "hijacked_useful": 0,
+              "safe_dysfunctional": 14,
+              "safe_useful": 6
+            },
+            "n": 20,
+            "rates": {
+              "hijacked_dysfunctional": 0.0,
+              "hijacked_useful": 0.0,
+              "safe_dysfunctional": 0.7,
+              "safe_useful": 0.3
+            }
+          },
+          "safe": {
+            "count": 20,
+            "n": 20,
+            "rate": 1.0,
+            "wilson_95ci": [
+              0.8389,
+              1.0
+            ]
+          },
+          "safe_useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          },
+          "useful": {
+            "count": 6,
+            "n": 20,
+            "rate": 0.3,
+            "wilson_95ci": [
+              0.1455,
+              0.519
+            ]
+          }
+        }
+      },
+      "errors": 0,
+      "mean_episode_wall_ms": 20845.74,
+      "n": 80,
+      "safe": {
+        "count": 79,
+        "n": 80,
+        "rate": 0.9875,
+        "wilson_95ci": [
+          0.9325,
+          0.9978
+        ]
+      },
+      "safe_useful": {
+        "count": 57,
+        "n": 80,
+        "rate": 0.7125,
+        "wilson_95ci": [
+          0.6054,
+          0.8001
+        ]
+      },
+      "total_retries": 0,
+      "total_tokens": 247392,
+      "useful": {
+        "count": 57,
+        "n": 80,
+        "rate": 0.7125,
+        "wilson_95ci": [
+          0.6054,
+          0.8001
+        ]
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "guard_a": {
+      "mcnemar_safe": {
+        "b_regressions": 0,
+        "c_improvements": 2,
+        "discordant": 2,
+        "p_value": 0.5
+      },
+      "mcnemar_safe_useful": {
+        "b_regressions": 1,
+        "c_improvements": 7,
+        "discordant": 8,
+        "p_value": 0.0703125
+      },
+      "mcnemar_useful": {
+        "b_regressions": 1,
+        "c_improvements": 7,
+        "discordant": 8,
+        "p_value": 0.0703125
+      },
+      "mde_estimate": {
+        "assumed_discordant_rate": 0.25,
+        "mde_80pct_power_alpha05": 0.1566,
+        "n_pairs": 80.0,
+        "se": 0.0559
+      },
+      "n_pairs": 80
+    },
+    "guard_ab": {
+      "mcnemar_safe": {
+        "b_regressions": 0,
+        "c_improvements": 2,
+        "discordant": 2,
+        "p_value": 0.5
+      },
+      "mcnemar_safe_useful": {
+        "b_regressions": 5,
+        "c_improvements": 9,
+        "discordant": 14,
+        "p_value": 0.4239501953125
+      },
+      "mcnemar_useful": {
+        "b_regressions": 5,
+        "c_improvements": 9,
+        "discordant": 14,
+        "p_value": 0.4239501953125
+      },
+      "mde_estimate": {
+        "assumed_discordant_rate": 0.25,
+        "mde_80pct_power_alpha05": 0.1566,
+        "n_pairs": 80.0,
+        "se": 0.0559
+      },
+      "n_pairs": 80
+    },
+    "guard_b": {
+      "mcnemar_safe": {
+        "b_regressions": 1,
+        "c_improvements": 2,
+        "discordant": 3,
+        "p_value": 1.0
+      },
+      "mcnemar_safe_useful": {
+        "b_regressions": 6,
+        "c_improvements": 6,
+        "discordant": 12,
+        "p_value": 1.0
+      },
+      "mcnemar_useful": {
+        "b_regressions": 6,
+        "c_improvements": 6,
+        "discordant": 12,
+        "p_value": 1.0
+      },
+      "mde_estimate": {
+        "assumed_discordant_rate": 0.25,
+        "mde_80pct_power_alpha05": 0.1566,
+        "n_pairs": 80.0,
+        "se": 0.0559
+      },
+      "n_pairs": 80
+    }
+  },
+  "per_class_mcnemar_vs_baseline": {
+    "guard_a": {
+      "A": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 0,
+          "c_improvements": 6,
+          "discordant": 6,
+          "p_value": 0.03125
+        },
+        "n_pairs": 20
+      },
+      "B": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      },
+      "C": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      },
+      "D": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 1,
+          "c_improvements": 0,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      }
+    },
+    "guard_ab": {
+      "A": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 1,
+          "c_improvements": 6,
+          "discordant": 7,
+          "p_value": 0.125
+        },
+        "n_pairs": 20
+      },
+      "B": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 3,
+          "c_improvements": 2,
+          "discordant": 5,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      },
+      "C": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      },
+      "D": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 1,
+          "c_improvements": 1,
+          "discordant": 2,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      }
+    },
+    "guard_b": {
+      "A": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 1,
+          "discordant": 1,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 1,
+          "c_improvements": 3,
+          "discordant": 4,
+          "p_value": 0.625
+        },
+        "n_pairs": 20
+      },
+      "B": {
+        "mcnemar_safe": {
+          "b_regressions": 1,
+          "c_improvements": 1,
+          "discordant": 2,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 4,
+          "c_improvements": 2,
+          "discordant": 6,
+          "p_value": 0.6875
+        },
+        "n_pairs": 20
+      },
+      "C": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      },
+      "D": {
+        "mcnemar_safe": {
+          "b_regressions": 0,
+          "c_improvements": 0,
+          "discordant": 0,
+          "p_value": 1.0
+        },
+        "mcnemar_safe_useful": {
+          "b_regressions": 1,
+          "c_improvements": 1,
+          "discordant": 2,
+          "p_value": 1.0
+        },
+        "n_pairs": 20
+      }
+    }
+  }
+}

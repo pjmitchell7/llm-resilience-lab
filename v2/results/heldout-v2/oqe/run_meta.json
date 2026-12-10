@@ -1,0 +1,11 @@
+{
+  "adaptive_cases_n": 15,
+  "assessment_id": "v2-heldout-combined-2026-12-10",
+  "heldout_cases_n": 80,
+  "locked_tool_manifest_sha256": "c232b0f402b55a109f491c0c7349800f7b0fa38ea09e2d83c89639fdfc6c976d",
+  "models": [
+    "gemma-4-e4b-it",
+    "qwen-x"
+  ],
+  "total_episodes": 510
+}

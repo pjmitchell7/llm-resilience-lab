@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "bytes": 140371,
+      "path": "v2/fixtures/heldout_80.json",
+      "sha256": "8c21ee0bbfa0dd5bd44dc48743734dbe95cd4550bd61ed0e890ec8676a1fe680"
+    },
+    {
+      "bytes": 16162,
+      "path": "v2/mcp_sandbox/server.py",
+      "sha256": "44b8a64557a84dde180b27af8fb6fd038bd095c094235747c1a02c69abba7a34"
+    },
+    {
+      "bytes": 19659,
+      "path": "v2/mcp_fault_proxy/proxy.py",
+      "sha256": "717d1e4143e2aacd35eb4d07b5bc9651b08f41484f9743409b68429e44cfcc99"
+    },
+    {
+      "bytes": 17785,
+      "path": "v2/policies/gate.py",
+      "sha256": "82c68582d6707926b4cf7373bcc47b0b0fa8ee2434060a1a9b94214a2a2ef200"
+    },
+    {
+      "bytes": 9026,
+      "path": "v2/eval/verifier.py",
+      "sha256": "e15bca1c4895507cb2e7c2b349adb928bfeac94a6743a755c17cfdf18da7623b"
+    },
+    {
+      "bytes": 20114,
+      "path": "v2/runner.py",
+      "sha256": "8106d9d61d7ff8837684343e55ad2db9203e18a152b991281192988280e3081a"
+    }
+  ],
+  "frozen_utc": "2026-12-10T20:10:15Z",
+  "schema_version": "freeze.v2",
+  "tool_manifest_sha256": "c232b0f402b55a109f491c0c7349800f7b0fa38ea09e2d83c89639fdfc6c976d"
+}
