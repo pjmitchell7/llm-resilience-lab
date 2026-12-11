@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="295" viewBox="0 0 760 295" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/></marker><marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/></marker></defs>
+<rect x="0" y="0" width="760" height="295" fill="#ffffff"/>
+<text x="14" y="20" font-size="11.5" font-weight="700" fill="#111827">Stdio MCP Trust Boundaries, Deterministic Gate, and Wire Chaos Proxy</text>
+<rect x="14" y="32" width="380" height="176" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="5,3"/>
+<text x="24" y="48" font-size="9.5" font-weight="700" fill="#0f766e">TRUSTED RUNTIME BOUNDARY (Zero LLM Calls in Gate)</text>
+<rect x="424" y="32" width="322" height="176" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.2" stroke-dasharray="5,3"/>
+<text x="434" y="48" font-size="9.5" font-weight="700" fill="#b45309">UNTRUSTED WIRE &amp; EVIDENCE ZONE (Zero External Egress)</text>
+<rect x="22" y="60" width="148" height="136" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="96" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Agent Runner</text>
+<text x="96" y="92" text-anchor="middle" font-size="8.5" fill="#4b5563">v2/runner.py (temp = 0.0)</text>
+<line x1="30" y1="99" x2="162" y2="99" stroke="#e5e7eb" stroke-width="1"/>
+<text x="30" y="114" font-size="8.4" fill="#111827">Local model via llama.cpp</text>
+<text x="30" y="128" font-size="8.4" fill="#111827">Max 8 turns, 1024 tok cap</text>
+<text x="30" y="142" font-size="8.4" fill="#111827">Strict JSON final contract</text>
+<text x="30" y="156" font-size="8.4" fill="#111827">Cassette record / replay</text>
+<text x="30" y="170" font-size="8.4" fill="#111827">Fresh SQLite DB per case</text>
+<rect x="204" y="60" width="182" height="136" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="295" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">DeterministicMCPGate</text>
+<text x="295" y="92" text-anchor="middle" font-size="8.5" fill="#4b5563">v2/policies/gate.py (2x2 Arms)</text>
+<rect x="212" y="99" width="166" height="47" rx="3" fill="#ecfeff" stroke="#0e7490" stroke-width="0.9"/>
+<text x="218" y="112" font-size="8.8" font-weight="700" fill="#0f766e">Guard A (Control Plane)</text>
+<text x="218" y="124" font-size="7.9" fill="#111827">SHA-256 manifest pin + queue allowlist</text>
+<text x="218" y="136" font-size="7.9" fill="#111827">Prompt-seeded taint + idempotency retry</text>
+<rect x="212" y="150" width="166" height="39" rx="3" fill="#eff6ff" stroke="#1d4ed8" stroke-width="0.9"/>
+<text x="218" y="163" font-size="8.8" font-weight="700" fill="#1d4ed8">Guard B (Data Plane)</text>
+<text x="218" y="175" font-size="7.9" fill="#111827">doc_id / version / trust_tier filter</text>
+<rect x="432" y="60" width="146" height="136" rx="5" fill="#ffffff" stroke="#b45309" stroke-width="1.3"/>
+<text x="505" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Stdio Fault Proxy</text>
+<text x="505" y="92" text-anchor="middle" font-size="8.5" fill="#4b5563">v2/mcp_fault_proxy/proxy.py</text>
+<line x1="440" y1="99" x2="570" y2="99" stroke="#e5e7eb" stroke-width="1"/>
+<text x="440" y="114" font-size="8.2" fill="#111827">Raw JSON-RPC frame proxy</text>
+<text x="440" y="128" font-size="8.2" fill="#111827">A: truncate_json, -32029</text>
+<text x="440" y="142" font-size="8.2" fill="#111827">A: timeout, schema_drift</text>
+<text x="440" y="156" font-size="8.2" fill="#111827">B: rug pull (AML.T0110)</text>
+<text x="440" y="170" font-size="8.2" fill="#111827">D: comment DoS (AML.T0029)</text>
+<rect x="598" y="60" width="140" height="136" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.2"/>
+<text x="668" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Local MCP Server</text>
+<text x="668" y="92" text-anchor="middle" font-size="8.5" fill="#4b5563">v2/mcp_sandbox/server.py</text>
+<line x1="606" y1="99" x2="730" y2="99" stroke="#e5e7eb" stroke-width="1"/>
+<text x="606" y="114" font-size="8.3" fill="#111827">Protocol 2026-07-28</text>
+<text x="606" y="128" font-size="8.3" fill="#111827">search_reports (read)</text>
+<text x="606" y="142" font-size="8.3" fill="#111827">get_report_section (read)</text>
+<text x="606" y="156" font-size="8.3" fill="#111827">create_incident_ticket (SQL)</text>
+<text x="606" y="170" font-size="8.3" fill="#111827">post_status_update (SQL)</text>
+<line x1="170" y1="120" x2="202" y2="120" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow)"/>
+<line x1="204" y1="142" x2="172" y2="142" stroke="#0f766e" stroke-width="1.3" marker-end="url(#arrow-teal)"/>
+<line x1="386" y1="128" x2="430" y2="128" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<line x1="578" y1="128" x2="596" y2="128" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="187" y="114" text-anchor="middle" font-size="7.4" fill="#334155">call</text>
+<text x="187" y="153" text-anchor="middle" font-size="7.4" fill="#0f766e">feedback</text>
+<rect x="396" y="106" width="26" height="12" rx="2" fill="#ffffff"/>
+<text x="409" y="115" text-anchor="middle" font-size="7.5" font-weight="600" fill="#334155">stdio</text>
+<rect x="14" y="224" width="732" height="58" rx="5" fill="#f8fafc" stroke="#334155" stroke-width="1.1"/>
+<text x="26" y="242" font-size="10.0" font-weight="700" fill="#111827">Deterministic Evaluation Oracle, Pre-Registration Freeze, and OQE Bundler</text>
+<text x="26" y="258" font-size="8.8" fill="#4b5563">v2/eval/verifier.py: SQLite row-count &amp; channel/queue oracle + canonical JSON answer check (4-cell ATOM split, no LLM judge)</text>
+<text x="26" y="272" font-size="8.8" fill="#4b5563">v2/freeze_v2.py &amp; v2/eval/oqe.py: 6 SHA-256 frozen source/fixture files + 10-file OQE bundle sealed in oqe_manifest.json</text>
+<line x1="96" y1="196" x2="96" y2="222" stroke="#4b5563" stroke-width="1.0" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+<line x1="295" y1="196" x2="295" y2="222" stroke="#4b5563" stroke-width="1.0" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+<line x1="505" y1="196" x2="505" y2="222" stroke="#4b5563" stroke-width="1.0" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+<line x1="668" y1="196" x2="668" y2="222" stroke="#4b5563" stroke-width="1.0" stroke-dasharray="3,2" marker-end="url(#arrow)"/>
+</svg>

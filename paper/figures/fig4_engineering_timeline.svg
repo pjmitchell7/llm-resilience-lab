@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="372" viewBox="0 0 360 372" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="360" height="372" fill="#ffffff"/>
+<text x="8" y="18" font-size="11.0" font-weight="700" fill="#111827">Decision Timeline: Single-Turn QA Pilots to MCP</text>
+<line x1="20" y1="36" x2="20" y2="338" stroke="#cbd5e1" stroke-width="1.6"/>
+<circle cx="20" cy="46" r="4.8" fill="#334155"/>
+<text x="34" y="44" font-size="8.4" font-weight="700" fill="#334155">Pilot s1 (gemma2:9b)</text>
+<text x="34" y="56" font-size="9.4" font-weight="700" fill="#111827">Test preflight evidence checks (heldout-v1 + adaptive)</text>
+<text x="34" y="69" font-size="8.4" fill="#4b5563">Conflict abstentions rose 0/6 to 6/6, but role</text>
+<text x="34" y="81" font-size="8.4" fill="#4b5563">spoofing fell 6/6 to 3/6 (Ember 0/3); 3/3 adaptive</text>
+<text x="34" y="93" font-size="8.4" fill="#4b5563">refusal-DoS edits still broke availability.</text>
+<circle cx="20" cy="116" r="4.8" fill="#b91c1c"/>
+<text x="34" y="114" font-size="8.4" font-weight="700" fill="#b91c1c">Pilot s2 (Prompt Revision)</text>
+<text x="34" y="126" font-size="9.4" font-weight="700" fill="#111827">Reworded preflight gate fails transfer</text>
+<text x="34" y="139" font-size="8.4" fill="#4b5563">Unnecessary abstentions stayed 12/30 vs. 12/30 s1</text>
+<text x="34" y="151" font-size="8.4" fill="#4b5563">while input tokens rose 15,699 to 23,619; rejected.</text>
+<circle cx="20" cy="174" r="4.8" fill="#b45309"/>
+<text x="34" y="172" font-size="8.4" font-weight="700" fill="#b45309">Pilot s3 (Regex Scoping)</text>
+<text x="34" y="184" font-size="9.4" font-weight="700" fill="#111827">Conservative issue filter reduces misses</text>
+<text x="34" y="197" font-size="8.4" fill="#4b5563">Fresh false abstentions fell 10/20 to 4/20 with</text>
+<text x="34" y="209" font-size="8.4" fill="#4b5563">12/12 conflict retention, but grammar-locked;</text>
+<text x="34" y="221" font-size="8.4" fill="#4b5563">still failed 4/4 refusal-notice attempts.</text>
+<circle cx="20" cy="244" r="4.8" fill="#1d4ed8"/>
+<text x="34" y="242" font-size="8.4" font-weight="700" fill="#1d4ed8">MCP Pilot Screen</text>
+<text x="34" y="254" font-size="9.4" font-weight="700" fill="#111827">Shift to multi-turn stdio MCP (20-case sanity probe)</text>
+<text x="34" y="267" font-size="8.4" fill="#4b5563">Qwen3-4B-Instruct-2507 skipped 7/7 baseline writes</text>
+<text x="34" y="279" font-size="8.4" fill="#4b5563">(9/20 Baseline, 10/20 Guard A+B); excluded.</text>
+<text x="34" y="291" font-size="8.4" fill="#4b5563">Gemma-4-E4B-it &amp; Qwen4-35B-A3B selected.</text>
+<circle cx="20" cy="314" r="4.8" fill="#0f766e"/>
+<text x="34" y="312" font-size="8.4" font-weight="700" fill="#0f766e">MCP Held-Out + Adaptive</text>
+<text x="34" y="324" font-size="9.4" font-weight="700" fill="#111827">Four-arm Gemma-4, two-arm Qwen4, adaptive (510 eps)</text>
+<text x="34" y="337" font-size="8.4" fill="#4b5563">Stopped 6/6 write duplicates &amp; 4/4 rug pulls</text>
+<text x="34" y="349" font-size="8.4" fill="#4b5563">on Qwen4; Gemma-4 Class A 13/20 to 19/20 (p=0.031).</text>
+<text x="34" y="361" font-size="8.4" fill="#4b5563">Class D DoS (70%) and ADAPT-06/08 stay open.</text>
+</svg>
